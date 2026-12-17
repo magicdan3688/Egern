@@ -216,8 +216,11 @@ DOMAIN-SUFFIX,live.chapanda.site
 DOMAIN-SUFFIX,play.chapandao.top
 DOMAIN-SUFFIX,play.chapanda.sbs
 DOMAIN-SUFFIX,jingcai.dijia.baby
-DOMAIN-KEYWORD,13.yusen.cyou
-DOMAIN-KEYWORD，yushen
+DOMAIN-SUFFIX,13.yusen.cyou
+DOMAIN-SUFFIX,aaa.yusen6.ccwu.cc
+DOMAIN-SUFFIX,emby.yusen.us.ci
+DOMAIN-SUFFIX,embya.yusen.cyou
+DOMAIN-SUFFIX,emby.yusen.cc.cd
 IP-CIDR,152.53.67.239/32,no-resolve
 IP-CIDR,168.119.137.205/32,no-resolve
 IP-CIDR,188.172.228.49/32,no-resolve
