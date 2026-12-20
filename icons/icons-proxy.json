@@ -1,0 +1,606 @@
+{
+  "name": "自建图标库 - 代理工具与策略",
+  "description": "代理工具与策略 (Proxy Clients, Policies & Network) | 自托管于 magicdan3688/Egern",
+  "icons": [
+    {
+      "name": "clashverge",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/clashverge.png"
+    },
+    {
+      "name": "Egern",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/Egern.png"
+    },
+    {
+      "name": "Loon(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/Loon%281%29.png"
+    },
+    {
+      "name": "Loon(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/Loon%282%29.png"
+    },
+    {
+      "name": "Loon(3)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/Loon%283%29.png"
+    },
+    {
+      "name": "Loon(4)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/Loon%284%29.png"
+    },
+    {
+      "name": "Loon(5)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/Loon%285%29.png"
+    },
+    {
+      "name": "Loon(6)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/Loon%286%29.png"
+    },
+    {
+      "name": "Loon(7)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/Loon%287%29.png"
+    },
+    {
+      "name": "Loon(8)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/Loon%288%29.png"
+    },
+    {
+      "name": "Loon",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/Loon.png"
+    },
+    {
+      "name": "loonsurgeEgern",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/loonsurgeEgern.png"
+    },
+    {
+      "name": "mihomo",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/mihomo.png"
+    },
+    {
+      "name": "quanx(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/quanx%281%29.png"
+    },
+    {
+      "name": "quanx(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/quanx%282%29.png"
+    },
+    {
+      "name": "quanx",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/quanx.png"
+    },
+    {
+      "name": "singbox",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/singbox.png"
+    },
+    {
+      "name": "Stash",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/Stash.png"
+    },
+    {
+      "name": "Surfboard",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/Surfboard.png"
+    },
+    {
+      "name": "Surge(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/Surge%281%29.png"
+    },
+    {
+      "name": "Surge(10)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/Surge%2810%29.png"
+    },
+    {
+      "name": "Surge(11)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/Surge%2811%29.png"
+    },
+    {
+      "name": "Surge(12)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/Surge%2812%29.png"
+    },
+    {
+      "name": "Surge(13)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/Surge%2813%29.png"
+    },
+    {
+      "name": "Surge(14)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/Surge%2814%29.png"
+    },
+    {
+      "name": "Surge(15)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/Surge%2815%29.png"
+    },
+    {
+      "name": "Surge(16)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/Surge%2816%29.png"
+    },
+    {
+      "name": "Surge(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/Surge%282%29.png"
+    },
+    {
+      "name": "Surge(3)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/Surge%283%29.png"
+    },
+    {
+      "name": "Surge(4)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/Surge%284%29.png"
+    },
+    {
+      "name": "Surge(5)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/Surge%285%29.png"
+    },
+    {
+      "name": "Surge(6)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/Surge%286%29.png"
+    },
+    {
+      "name": "Surge(7)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/Surge%287%29.png"
+    },
+    {
+      "name": "Surge(8)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/Surge%288%29.png"
+    },
+    {
+      "name": "Surge(9)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/Surge%289%29.png"
+    },
+    {
+      "name": "speedtest(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/speedtest%281%29.png"
+    },
+    {
+      "name": "speedtest(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/speedtest%282%29.png"
+    },
+    {
+      "name": "speedtest(3)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/speedtest%283%29.png"
+    },
+    {
+      "name": "speedtest",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/speedtest.png"
+    },
+    {
+      "name": "bitznet",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/bitznet.png"
+    },
+    {
+      "name": "sub(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/sub%281%29.png"
+    },
+    {
+      "name": "sub",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/sub.png"
+    },
+    {
+      "name": "tailscale",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/tailscale.png"
+    },
+    {
+      "name": "ad(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/ad%282%29.png"
+    },
+    {
+      "name": "ad(3)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/ad%283%29.png"
+    },
+    {
+      "name": "ad(4)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/ad%284%29.png"
+    },
+    {
+      "name": "ad(5)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/ad%285%29.png"
+    },
+    {
+      "name": "ad(6)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/ad%286%29.png"
+    },
+    {
+      "name": "ad(7)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/ad%287%29.png"
+    },
+    {
+      "name": "ad",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/ad.png"
+    },
+    {
+      "name": "blacklist(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/blacklist%281%29.png"
+    },
+    {
+      "name": "blacklist",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/blacklist.png"
+    },
+    {
+      "name": "chaxun(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/chaxun%282%29.png"
+    },
+    {
+      "name": "chaxun(3)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/chaxun%283%29.png"
+    },
+    {
+      "name": "chaxun",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/chaxun.png"
+    },
+    {
+      "name": "direct(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/direct%281%29.png"
+    },
+    {
+      "name": "direct(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/direct%282%29.png"
+    },
+    {
+      "name": "direct",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/direct.png"
+    },
+    {
+      "name": "doudi(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/doudi%281%29.png"
+    },
+    {
+      "name": "doudi",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/doudi.png"
+    },
+    {
+      "name": "fuzai(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/fuzai%281%29.png"
+    },
+    {
+      "name": "fuzai",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/fuzai.png"
+    },
+    {
+      "name": "ip",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/ip.png"
+    },
+    {
+      "name": "jichang",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/jichang.png"
+    },
+    {
+      "name": "lightning(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/lightning%281%29.png"
+    },
+    {
+      "name": "lightning(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/lightning%282%29.png"
+    },
+    {
+      "name": "lightning(3)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/lightning%283%29.png"
+    },
+    {
+      "name": "lightning(4)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/lightning%284%29.png"
+    },
+    {
+      "name": "lightning(5)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/lightning%285%29.png"
+    },
+    {
+      "name": "lightning(6)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/lightning%286%29.png"
+    },
+    {
+      "name": "lightning",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/lightning.png"
+    },
+    {
+      "name": "liuliang(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/liuliang%281%29.png"
+    },
+    {
+      "name": "liuliang(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/liuliang%282%29.png"
+    },
+    {
+      "name": "liuliang(3)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/liuliang%283%29.png"
+    },
+    {
+      "name": "liuliang(4)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/liuliang%284%29.png"
+    },
+    {
+      "name": "liuliang(5)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/liuliang%285%29.png"
+    },
+    {
+      "name": "liuliang(6)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/liuliang%286%29.png"
+    },
+    {
+      "name": "liuliang",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/liuliang.png"
+    },
+    {
+      "name": "Proxy",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/Proxy.png"
+    },
+    {
+      "name": "quanqiu(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/quanqiu%281%29.png"
+    },
+    {
+      "name": "quanqiu(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/quanqiu%282%29.png"
+    },
+    {
+      "name": "quanqiu(3)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/quanqiu%283%29.png"
+    },
+    {
+      "name": "quanqiu(4)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/quanqiu%284%29.png"
+    },
+    {
+      "name": "quanqiu",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/quanqiu.png"
+    },
+    {
+      "name": "rocket(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/rocket%281%29.png"
+    },
+    {
+      "name": "rocket(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/rocket%282%29.png"
+    },
+    {
+      "name": "rocket(3)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/rocket%283%29.png"
+    },
+    {
+      "name": "rocket(4)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/rocket%284%29.png"
+    },
+    {
+      "name": "rocket(5)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/rocket%285%29.png"
+    },
+    {
+      "name": "rocket(6)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/rocket%286%29.png"
+    },
+    {
+      "name": "rocket",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/rocket.png"
+    },
+    {
+      "name": "wangluo(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/wangluo%281%29.png"
+    },
+    {
+      "name": "wangluo(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/wangluo%282%29.png"
+    },
+    {
+      "name": "wangluo",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/wangluo.png"
+    },
+    {
+      "name": "xunhuan(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/xunhuan%281%29.png"
+    },
+    {
+      "name": "xunhuan",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/xunhuan.png"
+    },
+    {
+      "name": "zhuanyi(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/zhuanyi%281%29.png"
+    },
+    {
+      "name": "zhuanyi(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/zhuanyi%282%29.png"
+    },
+    {
+      "name": "zhuanyi(3)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/zhuanyi%283%29.png"
+    },
+    {
+      "name": "zhuanyi(4)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/zhuanyi%284%29.png"
+    },
+    {
+      "name": "zhuanyi",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/lige47/zhuanyi.png"
+    },
+    {
+      "name": "1.1.1.1",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/kelee/1.1.1.1.png"
+    },
+    {
+      "name": "Proton VPN",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/kelee/ProtonVPN.png"
+    },
+    {
+      "name": "腾讯广告",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/kelee/TencentAd.png"
+    },
+    {
+      "name": "字节跳动广告",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/kelee/ByteDanceAd.png"
+    },
+    {
+      "name": "BoxJS",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/kelee/BoxJS.png"
+    },
+    {
+      "name": "DNS防泄露",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/kelee/Prevent_DNS_Leaks.png"
+    },
+    {
+      "name": "HTTPDNS",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/kelee/HTTPDNS.png"
+    },
+    {
+      "name": "节点检测工具",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/kelee/Node_detection_tool.png"
+    },
+    {
+      "name": "Script-Hub",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/kelee/Script-Hub.png"
+    },
+    {
+      "name": "Sub-Store",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/kelee/Sub-Store.png"
+    },
+    {
+      "name": "广告拦截",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/kelee/RemoveAds.png"
+    },
+    {
+      "name": "远程资源转换器",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/kelee/RemoteResourceConverter.png"
+    },
+    {
+      "name": "Quantumult_X",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/qure/Quantumult_X.png"
+    },
+    {
+      "name": "Qure",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/qure/Qure.png"
+    },
+    {
+      "name": "Reject",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/qure/Reject.png"
+    },
+    {
+      "name": "Static",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/qure/Static.png"
+    },
+    {
+      "name": "Available",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/qure/Available.png"
+    },
+    {
+      "name": "Round_Robin",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/qure/Round_Robin.png"
+    },
+    {
+      "name": "SSID",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/qure/SSID.png"
+    },
+    {
+      "name": "ULB",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/qure/ULB.png"
+    },
+    {
+      "name": "Global",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/qure/Global.png"
+    },
+    {
+      "name": "Domestic",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/qure/Domestic.png"
+    },
+    {
+      "name": "Auto",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/qure/Auto.png"
+    },
+    {
+      "name": "Back",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/qure/Back.png"
+    },
+    {
+      "name": "Final",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/qure/Final.png"
+    },
+    {
+      "name": "Hijacking",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/qure/Hijacking.png"
+    },
+    {
+      "name": "Advertising",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/qure/Advertising.png"
+    },
+    {
+      "name": "AdWhite",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/qure/AdWhite.png"
+    },
+    {
+      "name": "AdBlack",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/qure/AdBlack.png"
+    },
+    {
+      "name": "Blackhole",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/qure/Blackhole.png"
+    },
+    {
+      "name": "SSL",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/qure/SSL.png"
+    },
+    {
+      "name": "Airport",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/qure/Airport.png"
+    },
+    {
+      "name": "Available_1",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/qure/Available_1.png"
+    },
+    {
+      "name": "BGP",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/qure/BGP.png"
+    },
+    {
+      "name": "Bypass",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/qure/Bypass.png"
+    },
+    {
+      "name": "Cellular",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/qure/Cellular.png"
+    },
+    {
+      "name": "Filter",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/qure/Filter.png"
+    },
+    {
+      "name": "Final_1",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/qure/Final_1.png"
+    },
+    {
+      "name": "GIA",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/qure/GIA.png"
+    },
+    {
+      "name": "IEPL",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/qure/IEPL.png"
+    },
+    {
+      "name": "IPLC",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/qure/IPLC.png"
+    },
+    {
+      "name": "Loop",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/qure/Loop.png"
+    },
+    {
+      "name": "Server",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/qure/Server.png"
+    },
+    {
+      "name": "ULB_1",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/qure/ULB_1.png"
+    },
+    {
+      "name": "Unlock",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/qure/Unlock.png"
+    },
+    {
+      "name": "SSID_1",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/qure/SSID_1.png"
+    },
+    {
+      "name": "Static_1",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/qure/Static_1.png"
+    },
+    {
+      "name": "Round_Robin_1",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/qure/Round_Robin_1.png"
+    },
+    {
+      "name": "WiFi",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/02-proxy/qure/WiFi.png"
+    }
+  ]
+}
