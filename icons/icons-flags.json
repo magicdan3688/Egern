@@ -1,1454 +1,1438 @@
 {
-  "name": "自建图标库 - 国家与地区旗帜",
-  "description": "国家与地区旗帜 (Flags & Regions) | 自托管于 magicdan3688/Egern",
+  "name": "自建图标库 - 国家",
+  "description": "国家 (Countries & Regions) | 自托管于 magicdan3688/Egern",
   "icons": [
     {
-      "name": "Argentina(1)",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/Argentina%281%29.png"
-    },
-    {
-      "name": "Argentina(2)",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/Argentina%282%29.png"
-    },
-    {
-      "name": "Argentina",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/Argentina.png"
-    },
-    {
-      "name": "Australia(1)",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/Australia%281%29.png"
-    },
-    {
-      "name": "Australia(2)",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/Australia%282%29.png"
-    },
-    {
-      "name": "Australia",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/Australia.png"
-    },
-    {
-      "name": "Brasil(1)",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/Brasil%281%29.png"
-    },
-    {
-      "name": "Brasil(2)",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/Brasil%282%29.png"
-    },
-    {
-      "name": "Brasil",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/Brasil.png"
-    },
-    {
-      "name": "chinese",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/chinese.png"
-    },
-    {
-      "name": "EuropeanUnion(1)",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/EuropeanUnion%281%29.png"
-    },
-    {
-      "name": "EuropeanUnion(2)",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/EuropeanUnion%282%29.png"
-    },
-    {
-      "name": "EuropeanUnion",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/EuropeanUnion.png"
-    },
-    {
-      "name": "FederalRepublicofNigeria(1)",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/FederalRepublicofNigeria%281%29.png"
-    },
-    {
-      "name": "FederalRepublicofNigeria(2)",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/FederalRepublicofNigeria%282%29.png"
-    },
-    {
-      "name": "FederalRepublicofNigeria",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/FederalRepublicofNigeria.png"
-    },
-    {
-      "name": "Germany(1)",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/Germany%281%29.png"
-    },
-    {
-      "name": "Germany(2)",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/Germany%282%29.png"
-    },
-    {
-      "name": "Germany",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/Germany.png"
-    },
-    {
-      "name": "Hongkong(1)",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/Hongkong%281%29.png"
-    },
-    {
-      "name": "Hongkong(2)",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/Hongkong%282%29.png"
-    },
-    {
-      "name": "Hongkong(3)",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/Hongkong%283%29.png"
-    },
-    {
-      "name": "Hongkong",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/Hongkong.png"
-    },
-    {
-      "name": "India(1)",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/India%281%29.png"
-    },
-    {
-      "name": "India(2)",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/India%282%29.png"
-    },
-    {
-      "name": "India",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/India.png"
-    },
-    {
-      "name": "Japan(1)",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/Japan%281%29.png"
-    },
-    {
-      "name": "Japan(2)",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/Japan%282%29.png"
-    },
-    {
-      "name": "Japan(3)",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/Japan%283%29.png"
-    },
-    {
-      "name": "Korea(1)",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/Korea%281%29.png"
-    },
-    {
-      "name": "Korea(2)",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/Korea%282%29.png"
-    },
-    {
-      "name": "Korea",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/Korea.png"
-    },
-    {
-      "name": "Macao(1)",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/Macao%281%29.png"
-    },
-    {
-      "name": "Macao(2)",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/Macao%282%29.png"
-    },
-    {
-      "name": "Macao",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/Macao.png"
-    },
-    {
-      "name": "Malaysia(1)",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/Malaysia%281%29.png"
-    },
-    {
-      "name": "Malaysia(2)",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/Malaysia%282%29.png"
-    },
-    {
-      "name": "Malaysia",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/Malaysia.png"
-    },
-    {
-      "name": "Netherlands(1)",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/Netherlands%281%29.png"
-    },
-    {
-      "name": "Netherlands(2)",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/Netherlands%282%29.png"
-    },
-    {
-      "name": "Netherlands",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/Netherlands.png"
-    },
-    {
-      "name": "NorthKorea(1)",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/NorthKorea%281%29.png"
-    },
-    {
-      "name": "NorthKorea(2)",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/NorthKorea%282%29.png"
-    },
-    {
-      "name": "NorthKorea",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/NorthKorea.png"
-    },
-    {
-      "name": "Poland(2)",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/Poland%282%29.png"
-    },
-    {
-      "name": "Poland(3)",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/Poland%283%29.png"
-    },
-    {
-      "name": "Poland",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/Poland.png"
-    },
-    {
-      "name": "RepublicofthePhilippines(1)",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/RepublicofthePhilippines%281%29.png"
-    },
-    {
-      "name": "RepublicofthePhilippines(2)",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/RepublicofthePhilippines%282%29.png"
-    },
-    {
-      "name": "RepublicofthePhilippines",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/RepublicofthePhilippines.png"
-    },
-    {
-      "name": "Russia(1)",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/Russia%281%29.png"
-    },
-    {
-      "name": "Russia(2)",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/Russia%282%29.png"
-    },
-    {
-      "name": "Russia",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/Russia.png"
-    },
-    {
-      "name": "singapore(1)",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/singapore%281%29.png"
-    },
-    {
-      "name": "singapore(2)",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/singapore%282%29.png"
-    },
-    {
-      "name": "singapore",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/singapore.png"
-    },
-    {
-      "name": "Spain(2)",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/Spain%282%29.png"
-    },
-    {
-      "name": "Spain",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/Spain.png"
-    },
-    {
-      "name": "taiwan(1)",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/taiwan%281%29.png"
-    },
-    {
-      "name": "taiwan(2)",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/taiwan%282%29.png"
-    },
-    {
-      "name": "taiwan(3)",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/taiwan%283%29.png"
-    },
-    {
-      "name": "taiwan(4)",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/taiwan%284%29.png"
-    },
-    {
-      "name": "taiwan",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/taiwan.png"
-    },
-    {
-      "name": "Thailand(1)",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/Thailand%281%29.png"
-    },
-    {
-      "name": "Thailand(2)",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/Thailand%282%29.png"
-    },
-    {
-      "name": "Thailand",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/Thailand.png"
-    },
-    {
-      "name": "Turkey(1)",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/Turkey%281%29.png"
-    },
-    {
-      "name": "Turkey(2)",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/Turkey%282%29.png"
-    },
-    {
-      "name": "Turkey",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/Turkey.png"
-    },
-    {
-      "name": "UnitedKingdom(1)",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/UnitedKingdom%281%29.png"
-    },
-    {
-      "name": "UnitedKingdom(2)",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/UnitedKingdom%282%29.png"
-    },
-    {
-      "name": "UnitedKingdom",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/UnitedKingdom.png"
-    },
-    {
-      "name": "US(1)",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/US%281%29.png"
-    },
-    {
-      "name": "US(2)",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/US%282%29.png"
-    },
-    {
-      "name": "US",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lige47/US.png"
-    },
-    {
-      "name": "Africa_Map",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/qure/Africa_Map.png"
-    },
-    {
-      "name": "America_Map",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/qure/America_Map.png"
-    },
-    {
-      "name": "Area",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/qure/Area.png"
-    },
-    {
-      "name": "Asia_Map",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/qure/Asia_Map.png"
-    },
-    {
-      "name": "AU",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/qure/AU.png"
-    },
-    {
-      "name": "BR",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/qure/BR.png"
-    },
-    {
-      "name": "Brazil",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/qure/Brazil.png"
-    },
-    {
-      "name": "CA",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/qure/CA.png"
-    },
-    {
-      "name": "Canada",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/qure/Canada.png"
-    },
-    {
-      "name": "China",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/qure/China.png"
-    },
-    {
-      "name": "China_Map",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/qure/China_Map.png"
-    },
-    {
-      "name": "CN",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/qure/CN.png"
-    },
-    {
-      "name": "DE",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/qure/DE.png"
-    },
-    {
-      "name": "EG",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/qure/EG.png"
-    },
-    {
-      "name": "Egypt",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/qure/Egypt.png"
-    },
-    {
-      "name": "EU",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/qure/EU.png"
-    },
-    {
-      "name": "European_Union",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/qure/European_Union.png"
-    },
-    {
-      "name": "Europe_Map",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/qure/Europe_Map.png"
-    },
-    {
-      "name": "FI",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/qure/FI.png"
-    },
-    {
-      "name": "Finland",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/qure/Finland.png"
-    },
-    {
-      "name": "FR",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/qure/FR.png"
-    },
-    {
-      "name": "France",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/qure/France.png"
-    },
-    {
-      "name": "HK",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/qure/HK.png"
-    },
-    {
-      "name": "Hong_Kong",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/qure/Hong_Kong.png"
-    },
-    {
-      "name": "IN",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/qure/IN.png"
-    },
-    {
-      "name": "Japan",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/qure/Japan.png"
-    },
-    {
-      "name": "JP",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/qure/JP.png"
-    },
-    {
-      "name": "KR",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/qure/KR.png"
-    },
-    {
-      "name": "MO",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/qure/MO.png"
-    },
-    {
-      "name": "MY",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/qure/MY.png"
-    },
-    {
-      "name": "Null_Nation",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/qure/Null_Nation.png"
-    },
-    {
-      "name": "Oceania_Map",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/qure/Oceania_Map.png"
-    },
-    {
-      "name": "PH",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/qure/PH.png"
-    },
-    {
-      "name": "Philippines",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/qure/Philippines.png"
-    },
-    {
-      "name": "RU",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/qure/RU.png"
-    },
-    {
-      "name": "SG",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/qure/SG.png"
-    },
-    {
-      "name": "TH",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/qure/TH.png"
-    },
-    {
-      "name": "TR",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/qure/TR.png"
-    },
-    {
-      "name": "TW",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/qure/TW.png"
-    },
-    {
-      "name": "UK",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/qure/UK.png"
-    },
-    {
-      "name": "UN",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/qure/UN.png"
-    },
-    {
-      "name": "United_Kingdom",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/qure/United_Kingdom.png"
-    },
-    {
-      "name": "United_Nations",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/qure/United_Nations.png"
-    },
-    {
-      "name": "United_States",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/qure/United_States.png"
-    },
-    {
-      "name": "United_States_Map",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/qure/United_States_Map.png"
-    },
-    {
-      "name": "World_Map",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/qure/World_Map.png"
-    },
-    {
-      "name": "LA",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/qure/LA.png"
-    },
-    {
-      "name": "LA_Map",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/qure/LA_Map.png"
-    },
-    {
-      "name": "Pirate_Nation",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/qure/Pirate_Nation.png"
-    },
-    {
-      "name": "AR",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/qure/AR.png"
-    },
-    {
-      "name": "Ukraine",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/qure/Ukraine.png"
-    },
-    {
-      "name": "UA",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/qure/UA.png"
-    },
-    {
-      "name": "AD",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/AD.png"
-    },
-    {
       "name": "AE",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/AE.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/AE.png"
     },
     {
       "name": "AF",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/AF.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/AF.png"
+    },
+    {
+      "name": "Africa_Map",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Africa_Map.png"
     },
     {
       "name": "AG",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/AG.png"
-    },
-    {
-      "name": "AI",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/AI.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/AG.png"
     },
     {
       "name": "AL",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/AL.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/AL.png"
     },
     {
       "name": "AM",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/AM.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/AM.png"
+    },
+    {
+      "name": "America_Map",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/America_Map.png"
     },
     {
       "name": "AN",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/AN.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/AN.png"
     },
     {
       "name": "AO",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/AO.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/AO.png"
+    },
+    {
+      "name": "AR",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/AR.png"
+    },
+    {
+      "name": "Area",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Area.png"
+    },
+    {
+      "name": "Argentina",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Argentina.png"
+    },
+    {
+      "name": "Argentina(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Argentina%281%29.png"
+    },
+    {
+      "name": "Argentina(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Argentina%282%29.png"
     },
     {
       "name": "AS",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/AS.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/AS.png"
+    },
+    {
+      "name": "Asia_Map",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Asia_Map.png"
     },
     {
       "name": "AT",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/AT.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/AT.png"
+    },
+    {
+      "name": "AU",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/AU.png"
+    },
+    {
+      "name": "Australia",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Australia.png"
+    },
+    {
+      "name": "Australia(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Australia%281%29.png"
+    },
+    {
+      "name": "Australia(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Australia%282%29.png"
     },
     {
       "name": "AW",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/AW.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/AW.png"
     },
     {
       "name": "AX",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/AX.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/AX.png"
     },
     {
       "name": "AZ",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/AZ.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/AZ.png"
     },
     {
       "name": "BA",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/BA.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/BA.png"
     },
     {
       "name": "BB",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/BB.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/BB.png"
     },
     {
       "name": "BD",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/BD.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/BD.png"
     },
     {
       "name": "BE",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/BE.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/BE.png"
     },
     {
       "name": "BF",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/BF.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/BF.png"
     },
     {
       "name": "BG",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/BG.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/BG.png"
     },
     {
       "name": "BH",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/BH.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/BH.png"
     },
     {
       "name": "BI",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/BI.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/BI.png"
     },
     {
       "name": "BJ",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/BJ.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/BJ.png"
     },
     {
       "name": "BL",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/BL.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/BL.png"
     },
     {
       "name": "BM",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/BM.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/BM.png"
     },
     {
       "name": "BN",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/BN.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/BN.png"
     },
     {
       "name": "BO",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/BO.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/BO.png"
+    },
+    {
+      "name": "BR",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/BR.png"
+    },
+    {
+      "name": "Brasil",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Brasil.png"
+    },
+    {
+      "name": "Brasil(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Brasil%281%29.png"
+    },
+    {
+      "name": "Brasil(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Brasil%282%29.png"
+    },
+    {
+      "name": "Brazil",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Brazil.png"
     },
     {
       "name": "BS",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/BS.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/BS.png"
     },
     {
       "name": "BT",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/BT.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/BT.png"
     },
     {
       "name": "BV",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/BV.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/BV.png"
     },
     {
       "name": "BW",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/BW.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/BW.png"
     },
     {
       "name": "BY",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/BY.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/BY.png"
     },
     {
       "name": "BZ",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/BZ.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/BZ.png"
+    },
+    {
+      "name": "CA",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/CA.png"
     },
     {
       "name": "CAF",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/CAF.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/CAF.png"
+    },
+    {
+      "name": "Canada",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Canada.png"
     },
     {
       "name": "CAS",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/CAS.png"
-    },
-    {
-      "name": "CC",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/CC.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/CAS.png"
     },
     {
       "name": "CD",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/CD.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/CD.png"
     },
     {
       "name": "CEU",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/CEU.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/CEU.png"
     },
     {
       "name": "CF",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/CF.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/CF.png"
     },
     {
       "name": "CG",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/CG.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/CG.png"
     },
     {
       "name": "CH",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/CH.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/CH.png"
+    },
+    {
+      "name": "China",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/China.png"
+    },
+    {
+      "name": "China_Map",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/China_Map.png"
+    },
+    {
+      "name": "chinese",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/chinese.png"
     },
     {
       "name": "CI",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/CI.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/CI.png"
     },
     {
       "name": "CK",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/CK.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/CK.png"
     },
     {
       "name": "CL",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/CL.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/CL.png"
     },
     {
       "name": "CM",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/CM.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/CM.png"
+    },
+    {
+      "name": "CN",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/CN.png"
     },
     {
       "name": "CNA",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/CNA.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/CNA.png"
     },
     {
       "name": "CO",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/CO.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/CO.png"
     },
     {
       "name": "COC",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/COC.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/COC.png"
     },
     {
       "name": "CR",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/CR.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/CR.png"
     },
     {
       "name": "CSA",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/CSA.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/CSA.png"
     },
     {
       "name": "CU",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/CU.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/CU.png"
     },
     {
       "name": "CV",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/CV.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/CV.png"
     },
     {
       "name": "CW",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/CW.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/CW.png"
     },
     {
       "name": "CX",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/CX.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/CX.png"
     },
     {
       "name": "CY",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/CY.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/CY.png"
     },
     {
       "name": "CZ",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/CZ.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/CZ.png"
+    },
+    {
+      "name": "DE",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/DE.png"
     },
     {
       "name": "DJ",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/DJ.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/DJ.png"
     },
     {
       "name": "DK",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/DK.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/DK.png"
     },
     {
       "name": "DM",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/DM.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/DM.png"
     },
     {
       "name": "DO",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/DO.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/DO.png"
     },
     {
       "name": "DZ",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/DZ.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/DZ.png"
     },
     {
       "name": "EC",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/EC.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/EC.png"
     },
     {
       "name": "EE",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/EE.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/EE.png"
+    },
+    {
+      "name": "EG",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/EG.png"
+    },
+    {
+      "name": "Egypt",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Egypt.png"
     },
     {
       "name": "EH",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/EH.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/EH.png"
     },
     {
       "name": "ER",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/ER.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/ER.png"
     },
     {
       "name": "ES",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/ES.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/ES.png"
     },
     {
       "name": "ET",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/ET.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/ET.png"
+    },
+    {
+      "name": "EU",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/EU.png"
+    },
+    {
+      "name": "Europe_Map",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Europe_Map.png"
+    },
+    {
+      "name": "European_Union",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/European_Union.png"
+    },
+    {
+      "name": "EuropeanUnion",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/EuropeanUnion.png"
+    },
+    {
+      "name": "EuropeanUnion(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/EuropeanUnion%281%29.png"
+    },
+    {
+      "name": "EuropeanUnion(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/EuropeanUnion%282%29.png"
+    },
+    {
+      "name": "FederalRepublicofNigeria",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/FederalRepublicofNigeria.png"
+    },
+    {
+      "name": "FederalRepublicofNigeria(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/FederalRepublicofNigeria%281%29.png"
+    },
+    {
+      "name": "FederalRepublicofNigeria(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/FederalRepublicofNigeria%282%29.png"
+    },
+    {
+      "name": "FI",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/FI.png"
+    },
+    {
+      "name": "Finland",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Finland.png"
     },
     {
       "name": "FJ",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/FJ.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/FJ.png"
     },
     {
       "name": "FK",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/FK.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/FK.png"
     },
     {
       "name": "FM",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/FM.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/FM.png"
     },
     {
       "name": "FO",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/FO.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/FO.png"
+    },
+    {
+      "name": "FR",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/FR.png"
+    },
+    {
+      "name": "France",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/France.png"
     },
     {
       "name": "GA",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/GA.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/GA.png"
     },
     {
       "name": "GB",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/GB.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/GB.png"
     },
     {
       "name": "GB-ENG",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/GB-ENG.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/GB-ENG.png"
     },
     {
       "name": "GB-NIR",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/GB-NIR.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/GB-NIR.png"
     },
     {
       "name": "GB-SCT",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/GB-SCT.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/GB-SCT.png"
     },
     {
       "name": "GB-WLS",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/GB-WLS.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/GB-WLS.png"
     },
     {
       "name": "GB-ZET",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/GB-ZET.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/GB-ZET.png"
     },
     {
       "name": "GD",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/GD.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/GD.png"
     },
     {
       "name": "GE",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/GE.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/GE.png"
+    },
+    {
+      "name": "Germany",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Germany.png"
+    },
+    {
+      "name": "Germany(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Germany%281%29.png"
+    },
+    {
+      "name": "Germany(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Germany%282%29.png"
     },
     {
       "name": "GF",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/GF.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/GF.png"
     },
     {
       "name": "GG",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/GG.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/GG.png"
     },
     {
       "name": "GH",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/GH.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/GH.png"
     },
     {
       "name": "GI",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/GI.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/GI.png"
     },
     {
       "name": "GL",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/GL.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/GL.png"
     },
     {
       "name": "GM",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/GM.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/GM.png"
     },
     {
       "name": "GN",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/GN.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/GN.png"
     },
     {
       "name": "GP",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/GP.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/GP.png"
     },
     {
       "name": "GQ",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/GQ.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/GQ.png"
     },
     {
       "name": "GR",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/GR.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/GR.png"
     },
     {
       "name": "GS",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/GS.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/GS.png"
     },
     {
       "name": "GT",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/GT.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/GT.png"
     },
     {
       "name": "GU",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/GU.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/GU.png"
     },
     {
       "name": "GW",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/GW.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/GW.png"
     },
     {
       "name": "GY",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/GY.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/GY.png"
+    },
+    {
+      "name": "HK",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/HK.png"
     },
     {
       "name": "HM",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/HM.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/HM.png"
     },
     {
       "name": "HN",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/HN.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/HN.png"
+    },
+    {
+      "name": "Hong_Kong",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Hong_Kong.png"
+    },
+    {
+      "name": "Hongkong",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Hongkong.png"
+    },
+    {
+      "name": "Hongkong(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Hongkong%281%29.png"
+    },
+    {
+      "name": "Hongkong(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Hongkong%282%29.png"
+    },
+    {
+      "name": "Hongkong(3)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Hongkong%283%29.png"
     },
     {
       "name": "HR",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/HR.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/HR.png"
     },
     {
       "name": "HT",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/HT.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/HT.png"
     },
     {
       "name": "HU",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/HU.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/HU.png"
     },
     {
       "name": "ID",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/ID.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/ID.png"
     },
     {
       "name": "IE",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/IE.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/IE.png"
     },
     {
       "name": "IL",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/IL.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/IL.png"
     },
     {
       "name": "IM",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/IM.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/IM.png"
+    },
+    {
+      "name": "IN",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/IN.png"
+    },
+    {
+      "name": "India",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/India.png"
+    },
+    {
+      "name": "India(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/India%281%29.png"
+    },
+    {
+      "name": "India(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/India%282%29.png"
     },
     {
       "name": "IO",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/IO.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/IO.png"
     },
     {
       "name": "IQ",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/IQ.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/IQ.png"
     },
     {
       "name": "IR",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/IR.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/IR.png"
     },
     {
       "name": "IS",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/IS.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/IS.png"
     },
     {
       "name": "IT",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/IT.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/IT.png"
+    },
+    {
+      "name": "Japan",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Japan.png"
+    },
+    {
+      "name": "Japan(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Japan%281%29.png"
+    },
+    {
+      "name": "Japan(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Japan%282%29.png"
+    },
+    {
+      "name": "Japan(3)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Japan%283%29.png"
     },
     {
       "name": "JE",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/JE.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/JE.png"
     },
     {
       "name": "JM",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/JM.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/JM.png"
     },
     {
       "name": "JO",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/JO.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/JO.png"
+    },
+    {
+      "name": "JP",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/JP.png"
     },
     {
       "name": "KE",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/KE.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/KE.png"
     },
     {
       "name": "KG",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/KG.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/KG.png"
     },
     {
       "name": "KH",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/KH.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/KH.png"
     },
     {
       "name": "KI",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/KI.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/KI.png"
     },
     {
       "name": "KM",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/KM.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/KM.png"
     },
     {
       "name": "KN",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/KN.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/KN.png"
+    },
+    {
+      "name": "Korea",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Korea.png"
+    },
+    {
+      "name": "Korea(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Korea%281%29.png"
+    },
+    {
+      "name": "Korea(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Korea%282%29.png"
     },
     {
       "name": "KP",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/KP.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/KP.png"
+    },
+    {
+      "name": "KR",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/KR.png"
     },
     {
       "name": "KW",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/KW.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/KW.png"
     },
     {
       "name": "KY",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/KY.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/KY.png"
     },
     {
       "name": "KZ",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/KZ.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/KZ.png"
+    },
+    {
+      "name": "LA",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/LA.png"
+    },
+    {
+      "name": "LA_Map",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/LA_Map.png"
     },
     {
       "name": "LB",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/LB.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/LB.png"
     },
     {
       "name": "LC",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/LC.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/LC.png"
     },
     {
       "name": "LGBT",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/LGBT.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/LGBT.png"
     },
     {
       "name": "LI",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/LI.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/LI.png"
     },
     {
       "name": "LK",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/LK.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/LK.png"
     },
     {
       "name": "LR",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/LR.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/LR.png"
     },
     {
       "name": "LS",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/LS.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/LS.png"
     },
     {
       "name": "LT",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/LT.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/LT.png"
     },
     {
       "name": "LU",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/LU.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/LU.png"
     },
     {
       "name": "LV",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/LV.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/LV.png"
     },
     {
       "name": "LY",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/LY.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/LY.png"
     },
     {
       "name": "MA",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/MA.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/MA.png"
+    },
+    {
+      "name": "Macao",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Macao.png"
+    },
+    {
+      "name": "Macao(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Macao%281%29.png"
+    },
+    {
+      "name": "Macao(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Macao%282%29.png"
+    },
+    {
+      "name": "Malaysia",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Malaysia.png"
+    },
+    {
+      "name": "Malaysia(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Malaysia%281%29.png"
+    },
+    {
+      "name": "Malaysia(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Malaysia%282%29.png"
     },
     {
       "name": "MC",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/MC.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/MC.png"
     },
     {
       "name": "MD",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/MD.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/MD.png"
     },
     {
       "name": "ME",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/ME.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/ME.png"
     },
     {
       "name": "MF",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/MF.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/MF.png"
     },
     {
       "name": "MG",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/MG.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/MG.png"
     },
     {
       "name": "MH",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/MH.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/MH.png"
     },
     {
       "name": "MK",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/MK.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/MK.png"
     },
     {
       "name": "ML",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/ML.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/ML.png"
     },
     {
       "name": "MM",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/MM.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/MM.png"
     },
     {
       "name": "MN",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/MN.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/MN.png"
+    },
+    {
+      "name": "MO",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/MO.png"
     },
     {
       "name": "MP",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/MP.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/MP.png"
     },
     {
       "name": "MQ_2",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/MQ_2.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/MQ_2.png"
     },
     {
       "name": "MR_2",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/MR_2.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/MR_2.png"
     },
     {
       "name": "MS",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/MS.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/MS.png"
     },
     {
       "name": "MT",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/MT.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/MT.png"
     },
     {
       "name": "MU",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/MU.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/MU.png"
     },
     {
       "name": "MV",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/MV.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/MV.png"
     },
     {
       "name": "MW",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/MW.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/MW.png"
     },
     {
       "name": "MX",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/MX.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/MX.png"
+    },
+    {
+      "name": "MY",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/MY.png"
     },
     {
       "name": "MZ",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/MZ.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/MZ.png"
     },
     {
       "name": "NA",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/NA.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/NA.png"
     },
     {
       "name": "NC",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/NC.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/NC.png"
     },
     {
       "name": "NE",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/NE.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/NE.png"
+    },
+    {
+      "name": "Netherlands",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Netherlands.png"
+    },
+    {
+      "name": "Netherlands(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Netherlands%281%29.png"
+    },
+    {
+      "name": "Netherlands(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Netherlands%282%29.png"
     },
     {
       "name": "NF",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/NF.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/NF.png"
     },
     {
       "name": "NG",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/NG.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/NG.png"
     },
     {
       "name": "NI",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/NI.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/NI.png"
     },
     {
       "name": "NL",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/NL.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/NL.png"
     },
     {
       "name": "NO",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/NO.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/NO.png"
+    },
+    {
+      "name": "NorthKorea",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/NorthKorea.png"
+    },
+    {
+      "name": "NorthKorea(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/NorthKorea%281%29.png"
+    },
+    {
+      "name": "NorthKorea(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/NorthKorea%282%29.png"
     },
     {
       "name": "NP",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/NP.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/NP.png"
     },
     {
       "name": "NR",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/NR.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/NR.png"
     },
     {
       "name": "NU",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/NU.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/NU.png"
+    },
+    {
+      "name": "Null_Nation",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Null_Nation.png"
     },
     {
       "name": "NZ",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/NZ.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/NZ.png"
+    },
+    {
+      "name": "Oceania_Map",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Oceania_Map.png"
     },
     {
       "name": "OM",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/OM.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/OM.png"
     },
     {
       "name": "PA",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/PA.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/PA.png"
     },
     {
       "name": "PE",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/PE.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/PE.png"
     },
     {
       "name": "PF",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/PF.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/PF.png"
     },
     {
       "name": "PG",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/PG.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/PG.png"
+    },
+    {
+      "name": "PH",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/PH.png"
+    },
+    {
+      "name": "Philippines",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Philippines.png"
+    },
+    {
+      "name": "Pirate_Nation",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Pirate_Nation.png"
     },
     {
       "name": "PK",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/PK.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/PK.png"
     },
     {
       "name": "PL",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/PL.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/PL.png"
     },
     {
       "name": "PM",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/PM.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/PM.png"
     },
     {
       "name": "PN",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/PN.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/PN.png"
+    },
+    {
+      "name": "Poland",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Poland.png"
+    },
+    {
+      "name": "Poland(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Poland%282%29.png"
+    },
+    {
+      "name": "Poland(3)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Poland%283%29.png"
     },
     {
       "name": "PR",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/PR.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/PR.png"
     },
     {
       "name": "PS",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/PS.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/PS.png"
     },
     {
       "name": "PT",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/PT.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/PT.png"
     },
     {
       "name": "PW",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/PW.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/PW.png"
     },
     {
       "name": "PY",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/PY.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/PY.png"
     },
     {
       "name": "QA",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/QA.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/QA.png"
+    },
+    {
+      "name": "RepublicofthePhilippines",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/RepublicofthePhilippines.png"
+    },
+    {
+      "name": "RepublicofthePhilippines(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/RepublicofthePhilippines%281%29.png"
+    },
+    {
+      "name": "RepublicofthePhilippines(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/RepublicofthePhilippines%282%29.png"
     },
     {
       "name": "RO",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/RO.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/RO.png"
     },
     {
       "name": "RS",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/RS.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/RS.png"
+    },
+    {
+      "name": "RU",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/RU.png"
+    },
+    {
+      "name": "Russia",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Russia.png"
+    },
+    {
+      "name": "Russia(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Russia%281%29.png"
+    },
+    {
+      "name": "Russia(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Russia%282%29.png"
     },
     {
       "name": "RW",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/RW.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/RW.png"
     },
     {
       "name": "SA",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/SA.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/SA.png"
     },
     {
       "name": "SB",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/SB.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/SB.png"
     },
     {
       "name": "SC",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/SC.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/SC.png"
     },
     {
       "name": "SD",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/SD.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/SD.png"
     },
     {
       "name": "SE",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/SE.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/SE.png"
+    },
+    {
+      "name": "SG",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/SG.png"
     },
     {
       "name": "SH_2",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/SH_2.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/SH_2.png"
     },
     {
       "name": "SI",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/SI.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/SI.png"
+    },
+    {
+      "name": "singapore",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/singapore.png"
+    },
+    {
+      "name": "singapore(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/singapore%281%29.png"
+    },
+    {
+      "name": "singapore(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/singapore%282%29.png"
     },
     {
       "name": "SK",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/SK.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/SK.png"
     },
     {
       "name": "SL",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/SL.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/SL.png"
     },
     {
       "name": "SM",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/SM.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/SM.png"
     },
     {
       "name": "SN",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/SN.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/SN.png"
     },
     {
       "name": "SO",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/SO.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/SO.png"
+    },
+    {
+      "name": "Spain",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Spain.png"
+    },
+    {
+      "name": "Spain(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Spain%282%29.png"
     },
     {
       "name": "SR",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/SR.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/SR.png"
     },
     {
       "name": "SS",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/SS.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/SS.png"
     },
     {
       "name": "ST",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/ST.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/ST.png"
     },
     {
       "name": "SV",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/SV.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/SV.png"
     },
     {
       "name": "SX",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/SX.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/SX.png"
     },
     {
       "name": "SY",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/SY.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/SY.png"
     },
     {
       "name": "SZ",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/SZ.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/SZ.png"
+    },
+    {
+      "name": "taiwan",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/taiwan.png"
+    },
+    {
+      "name": "taiwan(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/taiwan%281%29.png"
+    },
+    {
+      "name": "taiwan(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/taiwan%282%29.png"
+    },
+    {
+      "name": "taiwan(3)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/taiwan%283%29.png"
+    },
+    {
+      "name": "taiwan(4)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/taiwan%284%29.png"
     },
     {
       "name": "TC",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/TC.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/TC.png"
     },
     {
       "name": "TD",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/TD.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/TD.png"
     },
     {
       "name": "TG",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/TG.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/TG.png"
+    },
+    {
+      "name": "TH",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/TH.png"
+    },
+    {
+      "name": "Thailand",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Thailand.png"
+    },
+    {
+      "name": "Thailand(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Thailand%281%29.png"
+    },
+    {
+      "name": "Thailand(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Thailand%282%29.png"
     },
     {
       "name": "TJ",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/TJ.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/TJ.png"
     },
     {
       "name": "TK",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/TK.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/TK.png"
     },
     {
       "name": "TL",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/TL.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/TL.png"
     },
     {
       "name": "TM",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/TM.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/TM.png"
     },
     {
       "name": "TN",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/TN.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/TN.png"
     },
     {
       "name": "TO",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/TO.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/TO.png"
     },
     {
-      "name": "TT",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/TT.png"
+      "name": "TR",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/TR.png"
+    },
+    {
+      "name": "Turkey",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Turkey.png"
+    },
+    {
+      "name": "Turkey(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Turkey%281%29.png"
+    },
+    {
+      "name": "Turkey(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Turkey%282%29.png"
     },
     {
       "name": "TV",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/TV.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/TV.png"
+    },
+    {
+      "name": "TW",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/TW.png"
     },
     {
       "name": "TZ",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/TZ.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/TZ.png"
+    },
+    {
+      "name": "UA",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/UA.png"
     },
     {
       "name": "UG",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/UG.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/UG.png"
+    },
+    {
+      "name": "UK",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/UK.png"
+    },
+    {
+      "name": "Ukraine",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Ukraine.png"
     },
     {
       "name": "UM",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/UM.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/UM.png"
+    },
+    {
+      "name": "UN",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/UN.png"
+    },
+    {
+      "name": "United_Kingdom",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/United_Kingdom.png"
+    },
+    {
+      "name": "United_Nations",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/United_Nations.png"
+    },
+    {
+      "name": "United_States",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/United_States.png"
+    },
+    {
+      "name": "United_States_Map",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/United_States_Map.png"
+    },
+    {
+      "name": "UnitedKingdom",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/UnitedKingdom.png"
+    },
+    {
+      "name": "UnitedKingdom(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/UnitedKingdom%281%29.png"
+    },
+    {
+      "name": "UnitedKingdom(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/UnitedKingdom%282%29.png"
+    },
+    {
+      "name": "US",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/US.png"
+    },
+    {
+      "name": "US(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/US%281%29.png"
+    },
+    {
+      "name": "US(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/US%282%29.png"
     },
     {
       "name": "US-CA",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/US-CA.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/US-CA.png"
     },
     {
       "name": "UY",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/UY.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/UY.png"
     },
     {
       "name": "UZ",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/UZ.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/UZ.png"
     },
     {
       "name": "VA",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/VA.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/VA.png"
     },
     {
       "name": "VC",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/VC.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/VC.png"
     },
     {
       "name": "VE",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/VE.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/VE.png"
     },
     {
       "name": "VG",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/VG.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/VG.png"
     },
     {
       "name": "VI",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/VI.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/VI.png"
     },
     {
       "name": "VN",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/VN.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/VN.png"
     },
     {
       "name": "VU",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/VU.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/VU.png"
+    },
+    {
+      "name": "World_Map",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/World_Map.png"
     },
     {
       "name": "WS",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/WS.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/WS.png"
     },
     {
       "name": "WW",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/WW.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/WW.png"
     },
     {
       "name": "XK",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/XK.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/XK.png"
     },
     {
       "name": "YE",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/YE.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/YE.png"
     },
     {
       "name": "YT",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/YT.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/YT.png"
     },
     {
       "name": "ZA",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/ZA.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/ZA.png"
     },
     {
       "name": "ZM",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/ZM.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/ZM.png"
     },
     {
       "name": "ZW",
-      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/01-flags/lodepuly/ZW.png"
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/ZW.png"
     }
   ]
 }

@@ -1,0 +1,1802 @@
+{
+  "name": "自建图标库 - 国外应用",
+  "description": "国外应用 (Foreign Apps) | 自托管于 magicdan3688/Egern",
+  "icons": [
+    {
+      "name": "AppleIntelligence",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/ai/AppleIntelligence.png"
+    },
+    {
+      "name": "AppleIntelligence(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/ai/AppleIntelligence%281%29.png"
+    },
+    {
+      "name": "AppleIntelligence(3)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/ai/AppleIntelligence%283%29.png"
+    },
+    {
+      "name": "AppleIntelligence(4)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/ai/AppleIntelligence%284%29.png"
+    },
+    {
+      "name": "AppleIntelligence(5)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/ai/AppleIntelligence%285%29.png"
+    },
+    {
+      "name": "ChatGPT",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/ai/ChatGPT.png"
+    },
+    {
+      "name": "chatgpt(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/ai/chatgpt%281%29.png"
+    },
+    {
+      "name": "chatgpt(balck)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/ai/chatgpt%28balck%29.png"
+    },
+    {
+      "name": "chatgpt(white)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/ai/chatgpt%28white%29.png"
+    },
+    {
+      "name": "chatgpt(white1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/ai/chatgpt%28white1%29.png"
+    },
+    {
+      "name": "chatGPT-green",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/ai/chatGPT-green.png"
+    },
+    {
+      "name": "chatgpt4.0",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/ai/chatgpt4.0.png"
+    },
+    {
+      "name": "claude",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/ai/claude.png"
+    },
+    {
+      "name": "claude(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/ai/claude%281%29.png"
+    },
+    {
+      "name": "Copilot",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/ai/Copilot.png"
+    },
+    {
+      "name": "Copilot(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/ai/Copilot%281%29.png"
+    },
+    {
+      "name": "cursor",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/ai/cursor.png"
+    },
+    {
+      "name": "gemini",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/ai/gemini.png"
+    },
+    {
+      "name": "gemini(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/ai/gemini%281%29.png"
+    },
+    {
+      "name": "Google Gemini",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/ai/GoogleGemini.png"
+    },
+    {
+      "name": "grok",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/ai/grok.png"
+    },
+    {
+      "name": "Microsoft Copilot",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/ai/MicrosoftCopilot.png"
+    },
+    {
+      "name": "Mistral AI",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/ai/MistralAI.png"
+    },
+    {
+      "name": "Muse",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/ai/Muse.png"
+    },
+    {
+      "name": "openminds",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/ai/openminds.png"
+    },
+    {
+      "name": "Perplexity",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/ai/Perplexity.png"
+    },
+    {
+      "name": "suno",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/ai/suno.png"
+    },
+    {
+      "name": "5iTV",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/5iTV.png"
+    },
+    {
+      "name": "AbemaTV",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/AbemaTV.png"
+    },
+    {
+      "name": "AfreecaTV",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/AfreecaTV.png"
+    },
+    {
+      "name": "All4",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/All4.png"
+    },
+    {
+      "name": "Apple_Music",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/Apple_Music.png"
+    },
+    {
+      "name": "Apple_News",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/Apple_News.png"
+    },
+    {
+      "name": "Apple_TV",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/Apple_TV.png"
+    },
+    {
+      "name": "Apple_TV_Plus",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/Apple_TV_Plus.png"
+    },
+    {
+      "name": "ApplePodcasts",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/ApplePodcasts.png"
+    },
+    {
+      "name": "ApplePodcasts(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/ApplePodcasts%281%29.png"
+    },
+    {
+      "name": "AppleTV",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/AppleTV.png"
+    },
+    {
+      "name": "Audiomack",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/Audiomack.png"
+    },
+    {
+      "name": "Bahamut",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/Bahamut.png"
+    },
+    {
+      "name": "bahamute",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/bahamute.png"
+    },
+    {
+      "name": "bbc",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/bbc.png"
+    },
+    {
+      "name": "bbc(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/bbc%281%29.png"
+    },
+    {
+      "name": "bbc(3)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/bbc%283%29.png"
+    },
+    {
+      "name": "BBC_iPlayer",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/BBC_iPlayer.png"
+    },
+    {
+      "name": "BBC_iPlayer_1",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/BBC_iPlayer_1.png"
+    },
+    {
+      "name": "BBC_iPlayer_2",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/BBC_iPlayer_2.png"
+    },
+    {
+      "name": "Bookpedia",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/Bookpedia.png"
+    },
+    {
+      "name": "Dazn",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/Dazn.png"
+    },
+    {
+      "name": "DAZN_1",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/DAZN_1.png"
+    },
+    {
+      "name": "DAZN_2",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/DAZN_2.png"
+    },
+    {
+      "name": "deezer",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/deezer.png"
+    },
+    {
+      "name": "deezer_1",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/deezer_1.png"
+    },
+    {
+      "name": "deezer_2",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/deezer_2.png"
+    },
+    {
+      "name": "Discovery+",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/Discovery%2B.png"
+    },
+    {
+      "name": "disney",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/disney.png"
+    },
+    {
+      "name": "disney(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/disney%281%29.png"
+    },
+    {
+      "name": "disney(black)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/disney%28black%29.png"
+    },
+    {
+      "name": "disney(blue)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/disney%28blue%29.png"
+    },
+    {
+      "name": "Disney+",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/Disney%2B.png"
+    },
+    {
+      "name": "Disney+_1",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/Disney%2B_1.png"
+    },
+    {
+      "name": "Disney+_2",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/Disney%2B_2.png"
+    },
+    {
+      "name": "emby",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/emby.png"
+    },
+    {
+      "name": "emby(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/emby%281%29.png"
+    },
+    {
+      "name": "encoreTVB",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/encoreTVB.png"
+    },
+    {
+      "name": "ESPN+",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/ESPN%2B.png"
+    },
+    {
+      "name": "ESPN+_1",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/ESPN%2B_1.png"
+    },
+    {
+      "name": "ESPN+_2",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/ESPN%2B_2.png"
+    },
+    {
+      "name": "exhentai",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/exhentai.png"
+    },
+    {
+      "name": "f1",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/f1.png"
+    },
+    {
+      "name": "FOX",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/FOX.png"
+    },
+    {
+      "name": "friDay",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/friDay.png"
+    },
+    {
+      "name": "fuboTV",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/fuboTV.png"
+    },
+    {
+      "name": "HBO",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/HBO.png"
+    },
+    {
+      "name": "HBO_1",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/HBO_1.png"
+    },
+    {
+      "name": "HBO_2",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/HBO_2.png"
+    },
+    {
+      "name": "HBO_GO",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/HBO_GO.png"
+    },
+    {
+      "name": "HBO_GO_1",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/HBO_GO_1.png"
+    },
+    {
+      "name": "HBO_GO_2",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/HBO_GO_2.png"
+    },
+    {
+      "name": "HBO_Max",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/HBO_Max.png"
+    },
+    {
+      "name": "HBOmax",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/HBOmax.png"
+    },
+    {
+      "name": "HBOmax(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/HBOmax%281%29.png"
+    },
+    {
+      "name": "himalaya",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/himalaya.png"
+    },
+    {
+      "name": "Hulu",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/Hulu.png"
+    },
+    {
+      "name": "Hulu_1",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/Hulu_1.png"
+    },
+    {
+      "name": "infuse",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/infuse.png"
+    },
+    {
+      "name": "Infuse_7",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/Infuse_7.png"
+    },
+    {
+      "name": "ITV",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/ITV.png"
+    },
+    {
+      "name": "ITV_1",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/ITV_1.png"
+    },
+    {
+      "name": "ITV_2",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/ITV_2.png"
+    },
+    {
+      "name": "jellyfin",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/jellyfin.png"
+    },
+    {
+      "name": "JOOX",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/JOOX.png"
+    },
+    {
+      "name": "KKBOX",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/KKBOX.png"
+    },
+    {
+      "name": "KKTV",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/KKTV.png"
+    },
+    {
+      "name": "LineTV",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/LineTV.png"
+    },
+    {
+      "name": "LiTV",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/LiTV.png"
+    },
+    {
+      "name": "max",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/max.png"
+    },
+    {
+      "name": "max(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/max%281%29.png"
+    },
+    {
+      "name": "max(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/max%282%29.png"
+    },
+    {
+      "name": "My5",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/My5.png"
+    },
+    {
+      "name": "myTV_SUPER",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/myTV_SUPER.png"
+    },
+    {
+      "name": "NBA",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/NBA.png"
+    },
+    {
+      "name": "NBC",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/NBC.png"
+    },
+    {
+      "name": "netflix",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/netflix.png"
+    },
+    {
+      "name": "netflix(old)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/netflix%28old%29.png"
+    },
+    {
+      "name": "netflix(red)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/netflix%28red%29.png"
+    },
+    {
+      "name": "Netflix_Letter",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/Netflix_Letter.png"
+    },
+    {
+      "name": "niconico",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/niconico.png"
+    },
+    {
+      "name": "niconico_1",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/niconico_1.png"
+    },
+    {
+      "name": "niconico_2",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/niconico_2.png"
+    },
+    {
+      "name": "nowe",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/nowe.png"
+    },
+    {
+      "name": "nowplayer",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/nowplayer.png"
+    },
+    {
+      "name": "Pandora",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/Pandora.png"
+    },
+    {
+      "name": "Paramount",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/Paramount.png"
+    },
+    {
+      "name": "Paramount+",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/Paramount%2B.png"
+    },
+    {
+      "name": "PBS",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/PBS.png"
+    },
+    {
+      "name": "Peacock",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/Peacock.png"
+    },
+    {
+      "name": "Peacock_1",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/Peacock_1.png"
+    },
+    {
+      "name": "Peacock_2",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/Peacock_2.png"
+    },
+    {
+      "name": "pear",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/pear.png"
+    },
+    {
+      "name": "plex",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/plex.png"
+    },
+    {
+      "name": "Pornhub",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/Pornhub.png"
+    },
+    {
+      "name": "Pornhub_1",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/Pornhub_1.png"
+    },
+    {
+      "name": "Pornhub_2",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/Pornhub_2.png"
+    },
+    {
+      "name": "Prime Video",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/PrimeVideo_2.png"
+    },
+    {
+      "name": "Prime_Video",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/Prime_Video.png"
+    },
+    {
+      "name": "Prime_Video_1",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/Prime_Video_1.png"
+    },
+    {
+      "name": "Prime_Video_2",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/Prime_Video_2.png"
+    },
+    {
+      "name": "PrimeVideo",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/PrimeVideo.png"
+    },
+    {
+      "name": "ReelShort",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/ReelShort.png"
+    },
+    {
+      "name": "Sling_TV",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/Sling_TV.png"
+    },
+    {
+      "name": "Sofascore",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/Sofascore.png"
+    },
+    {
+      "name": "spotify",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/spotify.png"
+    },
+    {
+      "name": "spotify(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/spotify%281%29.png"
+    },
+    {
+      "name": "spotify(green)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/spotify%28green%29.png"
+    },
+    {
+      "name": "spotify(green)(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/spotify%28green%29%281%29.png"
+    },
+    {
+      "name": "Star+",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/Star%2B.png"
+    },
+    {
+      "name": "STARZ",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/STARZ.png"
+    },
+    {
+      "name": "TIDAL",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/TIDAL.png"
+    },
+    {
+      "name": "TIDAL_1",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/TIDAL_1.png"
+    },
+    {
+      "name": "TIDAL_2",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/TIDAL_2.png"
+    },
+    {
+      "name": "tiktok",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/tiktok.png"
+    },
+    {
+      "name": "tiktok((2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/tiktok%28%282%29.png"
+    },
+    {
+      "name": "tiktok(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/tiktok%281%29.png"
+    },
+    {
+      "name": "TikTok_1",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/TikTok_1.png"
+    },
+    {
+      "name": "TikTok_2",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/TikTok_2.png"
+    },
+    {
+      "name": "TMDB",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/TMDB.png"
+    },
+    {
+      "name": "trakt",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/trakt.png"
+    },
+    {
+      "name": "trakt(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/trakt%281%29.png"
+    },
+    {
+      "name": "TubeMax",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/TubeMax.png"
+    },
+    {
+      "name": "Tubi",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/Tubi.png"
+    },
+    {
+      "name": "TVB",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/TVB.png"
+    },
+    {
+      "name": "TVBAnywhere",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/TVBAnywhere.png"
+    },
+    {
+      "name": "twitch",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/twitch.png"
+    },
+    {
+      "name": "twitch(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/twitch%281%29.png"
+    },
+    {
+      "name": "Vimeo",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/Vimeo.png"
+    },
+    {
+      "name": "Viu",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/Viu.png"
+    },
+    {
+      "name": "ViuTV",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/ViuTV.png"
+    },
+    {
+      "name": "Yealico",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/Yealico.png"
+    },
+    {
+      "name": "Youtube",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/Youtube.png"
+    },
+    {
+      "name": "YouTube Music",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/YouTubeMusic.png"
+    },
+    {
+      "name": "youtube(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/youtube%281%29.png"
+    },
+    {
+      "name": "youtube(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/youtube%282%29.png"
+    },
+    {
+      "name": "youtube(3)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/youtube%283%29.png"
+    },
+    {
+      "name": "youtube(4)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/youtube%284%29.png"
+    },
+    {
+      "name": "YouTube_Letter",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/YouTube_Letter.png"
+    },
+    {
+      "name": "YouTube_Music",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/media/YouTube_Music.png"
+    },
+    {
+      "name": "Bluesky",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/Bluesky.png"
+    },
+    {
+      "name": "BlueskySocial",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/BlueskySocial.png"
+    },
+    {
+      "name": "BlueskySocial(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/BlueskySocial%281%29.png"
+    },
+    {
+      "name": "Clubhouse",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/Clubhouse.png"
+    },
+    {
+      "name": "Clubhouse_1",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/Clubhouse_1.png"
+    },
+    {
+      "name": "Clubhouse_2",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/Clubhouse_2.png"
+    },
+    {
+      "name": "DCard",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/DCard.png"
+    },
+    {
+      "name": "discord",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/discord.png"
+    },
+    {
+      "name": "discord(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/discord%281%29.png"
+    },
+    {
+      "name": "discord(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/discord%282%29.png"
+    },
+    {
+      "name": "discord(3)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/discord%283%29.png"
+    },
+    {
+      "name": "Elk",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/Elk.png"
+    },
+    {
+      "name": "facebook",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/facebook.png"
+    },
+    {
+      "name": "facebook(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/facebook%281%29.png"
+    },
+    {
+      "name": "facebook(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/facebook%282%29.png"
+    },
+    {
+      "name": "facebook(3)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/facebook%283%29.png"
+    },
+    {
+      "name": "instagram",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/instagram.png"
+    },
+    {
+      "name": "instagram(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/instagram%281%29.png"
+    },
+    {
+      "name": "instagram(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/instagram%282%29.png"
+    },
+    {
+      "name": "instagram(3)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/instagram%283%29.png"
+    },
+    {
+      "name": "Kakao",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/Kakao.png"
+    },
+    {
+      "name": "kakaotalk",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/kakaotalk.png"
+    },
+    {
+      "name": "kakaotalk(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/kakaotalk%281%29.png"
+    },
+    {
+      "name": "Line",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/Line.png"
+    },
+    {
+      "name": "linkedin",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/linkedin.png"
+    },
+    {
+      "name": "meta",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/meta.png"
+    },
+    {
+      "name": "nagram",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/nagram.png"
+    },
+    {
+      "name": "Nicegram",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/Nicegram.png"
+    },
+    {
+      "name": "pingme",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/pingme.png"
+    },
+    {
+      "name": "Pinterest",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/Pinterest.png"
+    },
+    {
+      "name": "pixiv",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/pixiv.png"
+    },
+    {
+      "name": "pixiv(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/pixiv%281%29.png"
+    },
+    {
+      "name": "pixiv(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/pixiv%282%29.png"
+    },
+    {
+      "name": "reddit",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/reddit.png"
+    },
+    {
+      "name": "reddit(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/reddit%281%29.png"
+    },
+    {
+      "name": "reddit(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/reddit%282%29.png"
+    },
+    {
+      "name": "Signal",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/Signal.png"
+    },
+    {
+      "name": "slack",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/slack.png"
+    },
+    {
+      "name": "Swiftgram",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/Swiftgram.png"
+    },
+    {
+      "name": "Swiftgram(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/Swiftgram%281%29.png"
+    },
+    {
+      "name": "Swiftgram(10)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/Swiftgram%2810%29.png"
+    },
+    {
+      "name": "Swiftgram(11)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/Swiftgram%2811%29.png"
+    },
+    {
+      "name": "Swiftgram(12)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/Swiftgram%2812%29.png"
+    },
+    {
+      "name": "Swiftgram(13)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/Swiftgram%2813%29.png"
+    },
+    {
+      "name": "Swiftgram(14)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/Swiftgram%2814%29.png"
+    },
+    {
+      "name": "Swiftgram(15)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/Swiftgram%2815%29.png"
+    },
+    {
+      "name": "Swiftgram(16)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/Swiftgram%2816%29.png"
+    },
+    {
+      "name": "Swiftgram(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/Swiftgram%282%29.png"
+    },
+    {
+      "name": "Swiftgram(3)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/Swiftgram%283%29.png"
+    },
+    {
+      "name": "Swiftgram(4)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/Swiftgram%284%29.png"
+    },
+    {
+      "name": "Swiftgram(5)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/Swiftgram%285%29.png"
+    },
+    {
+      "name": "Swiftgram(6)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/Swiftgram%286%29.png"
+    },
+    {
+      "name": "Swiftgram(7)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/Swiftgram%287%29.png"
+    },
+    {
+      "name": "Swiftgram(8)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/Swiftgram%288%29.png"
+    },
+    {
+      "name": "Swiftgram(9)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/Swiftgram%289%29.png"
+    },
+    {
+      "name": "talkatone",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/talkatone.png"
+    },
+    {
+      "name": "teams",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/teams.png"
+    },
+    {
+      "name": "telegram",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/telegram.png"
+    },
+    {
+      "name": "telegram(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/telegram%281%29.png"
+    },
+    {
+      "name": "telegram(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/telegram%282%29.png"
+    },
+    {
+      "name": "telegram(3)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/telegram%283%29.png"
+    },
+    {
+      "name": "telegram(4)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/telegram%284%29.png"
+    },
+    {
+      "name": "telegram(blue1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/telegram%28blue1%29.png"
+    },
+    {
+      "name": "Telegram_X",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/Telegram_X.png"
+    },
+    {
+      "name": "Telegrampremium",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/Telegrampremium.png"
+    },
+    {
+      "name": "Telegrampremium(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/Telegrampremium%281%29.png"
+    },
+    {
+      "name": "Threads",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/Threads.png"
+    },
+    {
+      "name": "Truth-Social",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/Truth-Social.png"
+    },
+    {
+      "name": "Tumblr",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/Tumblr.png"
+    },
+    {
+      "name": "Turrit",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/Turrit.png"
+    },
+    {
+      "name": "twitter",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/twitter.png"
+    },
+    {
+      "name": "twitter(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/twitter%281%29.png"
+    },
+    {
+      "name": "twitter(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/twitter%282%29.png"
+    },
+    {
+      "name": "twitter(3)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/twitter%283%29.png"
+    },
+    {
+      "name": "wetalk",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/wetalk.png"
+    },
+    {
+      "name": "whatsapp",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/whatsapp.png"
+    },
+    {
+      "name": "whatsapp(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/whatsapp%281%29.png"
+    },
+    {
+      "name": "whatsapp(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/whatsapp%282%29.png"
+    },
+    {
+      "name": "X",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/social/X.png"
+    },
+    {
+      "name": "EA",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/games/EA.png"
+    },
+    {
+      "name": "epic",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/games/epic.png"
+    },
+    {
+      "name": "epic(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/games/epic%281%29.png"
+    },
+    {
+      "name": "Epic_Games",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/games/Epic_Games.png"
+    },
+    {
+      "name": "Ingress",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/games/Ingress.png"
+    },
+    {
+      "name": "League_of_Legends",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/games/League_of_Legends.png"
+    },
+    {
+      "name": "LOL",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/games/LOL.png"
+    },
+    {
+      "name": "Nintendo",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/games/Nintendo.png"
+    },
+    {
+      "name": "PlayStation",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/games/PlayStation.png"
+    },
+    {
+      "name": "PlayStation_1",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/games/PlayStation_1.png"
+    },
+    {
+      "name": "roblox",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/games/roblox.png"
+    },
+    {
+      "name": "steam",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/games/steam.png"
+    },
+    {
+      "name": "steam(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/games/steam%281%29.png"
+    },
+    {
+      "name": "steam(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/games/steam%282%29.png"
+    },
+    {
+      "name": "Switch",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/games/Switch.png"
+    },
+    {
+      "name": "Ubisoft",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/games/Ubisoft.png"
+    },
+    {
+      "name": "xbox",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/games/xbox.png"
+    },
+    {
+      "name": "1password",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/dev-cloud/1password.png"
+    },
+    {
+      "name": "Adobe",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/dev-cloud/Adobe.png"
+    },
+    {
+      "name": "Adobe Creative Cloud",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/dev-cloud/Adobe_Creative_Cloud.png"
+    },
+    {
+      "name": "Adobe(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/dev-cloud/Adobe%281%29.png"
+    },
+    {
+      "name": "Adobeaftereffects",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/dev-cloud/Adobeaftereffects.png"
+    },
+    {
+      "name": "Adobeanimate",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/dev-cloud/Adobeanimate.png"
+    },
+    {
+      "name": "Adobeaudition",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/dev-cloud/Adobeaudition.png"
+    },
+    {
+      "name": "Adobecreativecloud",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/dev-cloud/Adobecreativecloud.png"
+    },
+    {
+      "name": "Adobeillustrator",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/dev-cloud/Adobeillustrator.png"
+    },
+    {
+      "name": "Adobeincopy",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/dev-cloud/Adobeincopy.png"
+    },
+    {
+      "name": "Adobeindesign",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/dev-cloud/Adobeindesign.png"
+    },
+    {
+      "name": "Adobelightroomclassic",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/dev-cloud/Adobelightroomclassic.png"
+    },
+    {
+      "name": "AdobeMediaEncoder",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/dev-cloud/AdobeMediaEncoder.png"
+    },
+    {
+      "name": "Adobephotoshop",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/dev-cloud/Adobephotoshop.png"
+    },
+    {
+      "name": "Adobepremiere",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/dev-cloud/Adobepremiere.png"
+    },
+    {
+      "name": "AdobeXD",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/dev-cloud/AdobeXD.png"
+    },
+    {
+      "name": "arista",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/dev-cloud/arista.png"
+    },
+    {
+      "name": "Azure",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/dev-cloud/Azure.png"
+    },
+    {
+      "name": "banwagong",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/dev-cloud/banwagong.png"
+    },
+    {
+      "name": "cisco",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/dev-cloud/cisco.png"
+    },
+    {
+      "name": "cloudflare",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/dev-cloud/cloudflare.png"
+    },
+    {
+      "name": "Cydia",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/dev-cloud/Cydia.png"
+    },
+    {
+      "name": "Debian",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/dev-cloud/Debian.png"
+    },
+    {
+      "name": "docker",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/dev-cloud/docker.png"
+    },
+    {
+      "name": "dropbox",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/dev-cloud/dropbox.png"
+    },
+    {
+      "name": "dropbox(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/dev-cloud/dropbox%281%29.png"
+    },
+    {
+      "name": "Enpass Password Manager",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/dev-cloud/Enpass_Password_Manager.png"
+    },
+    {
+      "name": "Equinix",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/dev-cloud/Equinix.png"
+    },
+    {
+      "name": "Figma",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/dev-cloud/Figma.png"
+    },
+    {
+      "name": "Filen",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/dev-cloud/Filen.png"
+    },
+    {
+      "name": "github",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/dev-cloud/github.png"
+    },
+    {
+      "name": "github(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/dev-cloud/github%281%29.png"
+    },
+    {
+      "name": "GitHub_Letter",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/dev-cloud/GitHub_Letter.png"
+    },
+    {
+      "name": "Google_Drive",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/dev-cloud/Google_Drive.png"
+    },
+    {
+      "name": "GoogleCloud",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/dev-cloud/GoogleCloud.png"
+    },
+    {
+      "name": "GoogleDrive",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/dev-cloud/GoogleDrive.png"
+    },
+    {
+      "name": "GoogleOne",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/dev-cloud/GoogleOne.png"
+    },
+    {
+      "name": "greencloud",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/dev-cloud/greencloud.png"
+    },
+    {
+      "name": "iCloud",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/dev-cloud/iCloud.png"
+    },
+    {
+      "name": "LegendVPS",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/dev-cloud/LegendVPS.png"
+    },
+    {
+      "name": "mega",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/dev-cloud/mega.png"
+    },
+    {
+      "name": "OneDrive",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/dev-cloud/OneDrive.png"
+    },
+    {
+      "name": "OneDrive(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/dev-cloud/OneDrive%281%29.png"
+    },
+    {
+      "name": "Oracle",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/dev-cloud/Oracle.png"
+    },
+    {
+      "name": "pCloud",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/dev-cloud/pCloud.png"
+    },
+    {
+      "name": "pikpak",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/dev-cloud/pikpak.png"
+    },
+    {
+      "name": "Proton Drive",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/dev-cloud/ProtonDrive.png"
+    },
+    {
+      "name": "Proton Pass",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/dev-cloud/ProtonPass.png"
+    },
+    {
+      "name": "Proton VPN",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/dev-cloud/ProtonVPN.png"
+    },
+    {
+      "name": "proxmox",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/dev-cloud/proxmox.png"
+    },
+    {
+      "name": "racknerd",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/dev-cloud/racknerd.png"
+    },
+    {
+      "name": "Raksmart",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/dev-cloud/Raksmart.png"
+    },
+    {
+      "name": "TeraBox",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/dev-cloud/TeraBox.png"
+    },
+    {
+      "name": "ubuntu",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/dev-cloud/ubuntu.png"
+    },
+    {
+      "name": "VMISS",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/dev-cloud/VMISS.png"
+    },
+    {
+      "name": "xTerm256",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/dev-cloud/xTerm256.png"
+    },
+    {
+      "name": "amazon",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/finance-shop/amazon.png"
+    },
+    {
+      "name": "amazon(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/finance-shop/amazon%281%29.png"
+    },
+    {
+      "name": "amazon(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/finance-shop/amazon%282%29.png"
+    },
+    {
+      "name": "Amazon_1",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/finance-shop/Amazon_1.png"
+    },
+    {
+      "name": "backpack",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/finance-shop/backpack.png"
+    },
+    {
+      "name": "bagel",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/finance-shop/bagel.png"
+    },
+    {
+      "name": "bian",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/finance-shop/bian.png"
+    },
+    {
+      "name": "Bitcoin",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/finance-shop/Bitcoin.png"
+    },
+    {
+      "name": "bitget",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/finance-shop/bitget.png"
+    },
+    {
+      "name": "bybit",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/finance-shop/bybit.png"
+    },
+    {
+      "name": "CapitalOne",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/finance-shop/CapitalOne.png"
+    },
+    {
+      "name": "coinbase",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/finance-shop/coinbase.png"
+    },
+    {
+      "name": "ether",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/finance-shop/ether.png"
+    },
+    {
+      "name": "gateio",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/finance-shop/gateio.png"
+    },
+    {
+      "name": "Gnosis",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/finance-shop/Gnosis.png"
+    },
+    {
+      "name": "GoogleAdsense",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/finance-shop/GoogleAdsense.png"
+    },
+    {
+      "name": "GooglePay",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/finance-shop/GooglePay.png"
+    },
+    {
+      "name": "HSBC",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/finance-shop/HSBC.png"
+    },
+    {
+      "name": "huobi",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/finance-shop/huobi.png"
+    },
+    {
+      "name": "KFC",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/finance-shop/KFC.png"
+    },
+    {
+      "name": "Kraken",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/finance-shop/Kraken.png"
+    },
+    {
+      "name": "longbridge",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/finance-shop/longbridge.png"
+    },
+    {
+      "name": "mcdonalds",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/finance-shop/mcdonalds.png"
+    },
+    {
+      "name": "mexc",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/finance-shop/mexc.png"
+    },
+    {
+      "name": "msx",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/finance-shop/msx.png"
+    },
+    {
+      "name": "N26",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/finance-shop/N26.png"
+    },
+    {
+      "name": "nike",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/finance-shop/nike.png"
+    },
+    {
+      "name": "okx",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/finance-shop/okx.png"
+    },
+    {
+      "name": "okx(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/finance-shop/okx%281%29.png"
+    },
+    {
+      "name": "OneKey",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/finance-shop/OneKey.png"
+    },
+    {
+      "name": "paga",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/finance-shop/paga.png"
+    },
+    {
+      "name": "paypal",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/finance-shop/paypal.png"
+    },
+    {
+      "name": "paypal(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/finance-shop/paypal%281%29.png"
+    },
+    {
+      "name": "paypal(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/finance-shop/paypal%282%29.png"
+    },
+    {
+      "name": "Polymarket",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/finance-shop/Polymarket.png"
+    },
+    {
+      "name": "redotpay",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/finance-shop/redotpay.png"
+    },
+    {
+      "name": "shop",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/finance-shop/shop.png"
+    },
+    {
+      "name": "stripe",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/finance-shop/stripe.png"
+    },
+    {
+      "name": "USDT",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/finance-shop/USDT.png"
+    },
+    {
+      "name": "wise",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/finance-shop/wise.png"
+    },
+    {
+      "name": "Agenda",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/Agenda.png"
+    },
+    {
+      "name": "App_Store",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/App_Store.png"
+    },
+    {
+      "name": "apple",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/apple.png"
+    },
+    {
+      "name": "apple(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/apple%281%29.png"
+    },
+    {
+      "name": "Apple_1",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/Apple_1.png"
+    },
+    {
+      "name": "Apple_2",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/Apple_2.png"
+    },
+    {
+      "name": "Apple_Fitness",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/Apple_Fitness.png"
+    },
+    {
+      "name": "Apple_Fitness+",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/Apple_Fitness%2B.png"
+    },
+    {
+      "name": "Apple_Fitness+_Letter",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/Apple_Fitness%2B_Letter.png"
+    },
+    {
+      "name": "Apple_Update",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/Apple_Update.png"
+    },
+    {
+      "name": "applefitness+",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/applefitness%2B.png"
+    },
+    {
+      "name": "AppRaven",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/AppRaven.png"
+    },
+    {
+      "name": "AppStore",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/AppStore.png"
+    },
+    {
+      "name": "AppStore(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/AppStore%281%29.png"
+    },
+    {
+      "name": "AppStore(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/AppStore%282%29.png"
+    },
+    {
+      "name": "bing",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/bing.png"
+    },
+    {
+      "name": "bing(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/bing%281%29.png"
+    },
+    {
+      "name": "bing(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/bing%282%29.png"
+    },
+    {
+      "name": "bing(3)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/bing%283%29.png"
+    },
+    {
+      "name": "chrom",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/chrom.png"
+    },
+    {
+      "name": "chrom(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/chrom%281%29.png"
+    },
+    {
+      "name": "Darkroom",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/Darkroom.png"
+    },
+    {
+      "name": "deepl",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/deepl.png"
+    },
+    {
+      "name": "Documents",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/Documents.png"
+    },
+    {
+      "name": "Drafts",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/Drafts.png"
+    },
+    {
+      "name": "duolingo",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/duolingo.png"
+    },
+    {
+      "name": "duolingo(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/duolingo%281%29.png"
+    },
+    {
+      "name": "Find_My",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/Find_My.png"
+    },
+    {
+      "name": "Firefox",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/Firefox.png"
+    },
+    {
+      "name": "giffgaff",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/giffgaff.png"
+    },
+    {
+      "name": "gmail",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/gmail.png"
+    },
+    {
+      "name": "gmail(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/gmail%281%29.png"
+    },
+    {
+      "name": "gmail(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/gmail%282%29.png"
+    },
+    {
+      "name": "goodnotes",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/goodnotes.png"
+    },
+    {
+      "name": "google",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/google.png"
+    },
+    {
+      "name": "google(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/google%281%29.png"
+    },
+    {
+      "name": "google(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/google%282%29.png"
+    },
+    {
+      "name": "Google_Opinion_Rewards",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/Google_Opinion_Rewards.png"
+    },
+    {
+      "name": "Google_Search",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/Google_Search.png"
+    },
+    {
+      "name": "GoogleEarth",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/GoogleEarth.png"
+    },
+    {
+      "name": "Googlemap",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/Googlemap.png"
+    },
+    {
+      "name": "Googlemap(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/Googlemap%281%29.png"
+    },
+    {
+      "name": "GooglePlay",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/GooglePlay.png"
+    },
+    {
+      "name": "GooglePlay(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/GooglePlay%281%29.png"
+    },
+    {
+      "name": "GoogleScholar",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/GoogleScholar.png"
+    },
+    {
+      "name": "Googlevoice",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/Googlevoice.png"
+    },
+    {
+      "name": "Googlevoice(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/Googlevoice%281%29.png"
+    },
+    {
+      "name": "Googlevoice(black1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/Googlevoice%28black1%29.png"
+    },
+    {
+      "name": "Grow",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/Grow.png"
+    },
+    {
+      "name": "Happy:Days",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/HappyDays.png"
+    },
+    {
+      "name": "Hong Kong Toolbar",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/HongKongToolbar.png"
+    },
+    {
+      "name": "Instapaper",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/Instapaper.png"
+    },
+    {
+      "name": "microsoft",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/microsoft.png"
+    },
+    {
+      "name": "microsoft(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/microsoft%281%29.png"
+    },
+    {
+      "name": "microsoft(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/microsoft%282%29.png"
+    },
+    {
+      "name": "Notability",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/Notability.png"
+    },
+    {
+      "name": "Notion",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/Notion.png"
+    },
+    {
+      "name": "OtterLife",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/OtterLife.png"
+    },
+    {
+      "name": "outlook",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/outlook.png"
+    },
+    {
+      "name": "outlook(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/outlook%281%29.png"
+    },
+    {
+      "name": "PDF点睛",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/PDF_Expert.png"
+    },
+    {
+      "name": "Picsart",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/Picsart.png"
+    },
+    {
+      "name": "PostBox",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/PostBox.png"
+    },
+    {
+      "name": "PostBox_1",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/PostBox_1.png"
+    },
+    {
+      "name": "ProCamera",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/ProCamera.png"
+    },
+    {
+      "name": "Proton Calendar",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/ProtonCalendar.png"
+    },
+    {
+      "name": "Proton Mail",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/ProtonMail_2.png"
+    },
+    {
+      "name": "ProtonMail",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/ProtonMail.png"
+    },
+    {
+      "name": "Safari",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/Safari.png"
+    },
+    {
+      "name": "Scanner Pro",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/Scanner_Pro.png"
+    },
+    {
+      "name": "Scholar",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/Scholar.png"
+    },
+    {
+      "name": "siri",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/siri.png"
+    },
+    {
+      "name": "siri(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/siri%281%29.png"
+    },
+    {
+      "name": "Spark",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/Spark.png"
+    },
+    {
+      "name": "testflight",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/testflight.png"
+    },
+    {
+      "name": "testflight(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/testflight%281%29.png"
+    },
+    {
+      "name": "testflight(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/testflight%282%29.png"
+    },
+    {
+      "name": "TestFlight_1",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/TestFlight_1.png"
+    },
+    {
+      "name": "TestFlight_2",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/TestFlight_2.png"
+    },
+    {
+      "name": "tmobile",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/tmobile.png"
+    },
+    {
+      "name": "TouchRetouch",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/TouchRetouch.png"
+    },
+    {
+      "name": "UpNote",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/UpNote.png"
+    },
+    {
+      "name": "vsco",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/vsco.png"
+    },
+    {
+      "name": "wikipedia",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/wikipedia.png"
+    },
+    {
+      "name": "Windows",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/Windows.png"
+    },
+    {
+      "name": "Windows_11",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/Windows_11.png"
+    },
+    {
+      "name": "Yahoo",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/Yahoo.png"
+    },
+    {
+      "name": "Yahoo_1",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/Yahoo_1.png"
+    },
+    {
+      "name": "zoomearth",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/zoomearth.png"
+    },
+    {
+      "name": "必应",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/Bing_2.png"
+    }
+  ]
+}

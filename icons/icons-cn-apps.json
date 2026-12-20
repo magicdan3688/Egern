@@ -1,0 +1,2022 @@
+{
+  "name": "自建图标库 - 国内应用",
+  "description": "国内应用 (Chinese Apps) | 自托管于 magicdan3688/Egern",
+  "icons": [
+    {
+      "name": "deepseek",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/ai/deepseek.png"
+    },
+    {
+      "name": "Dola",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/ai/Dola.png"
+    },
+    {
+      "name": "Kimi",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/ai/Kimi.png"
+    },
+    {
+      "name": "Manus",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/ai/Manus.png"
+    },
+    {
+      "name": "智谱清言",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/ai/ZhiPuChatGLM.png"
+    },
+    {
+      "name": "海螺AI",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/ai/AIWanJuan.png"
+    },
+    {
+      "name": "通义",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/ai/TongYi.png"
+    },
+    {
+      "name": "18akmanhua",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/18akmanhua.png"
+    },
+    {
+      "name": "51chigua",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/51chigua.png"
+    },
+    {
+      "name": "555电影",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/555DY.png"
+    },
+    {
+      "name": "acfun",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/acfun.png"
+    },
+    {
+      "name": "aiqiyi(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/aiqiyi%281%29.png"
+    },
+    {
+      "name": "aiqiyitiyu",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/aiqiyitiyu.png"
+    },
+    {
+      "name": "aqiyi",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/aqiyi.png"
+    },
+    {
+      "name": "bilibili",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/bilibili.png"
+    },
+    {
+      "name": "bilibili(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/bilibili%281%29.png"
+    },
+    {
+      "name": "bilibili(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/bilibili%282%29.png"
+    },
+    {
+      "name": "bilibili(3)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/bilibili%283%29.png"
+    },
+    {
+      "name": "bilibili(4)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/bilibili%284%29.png"
+    },
+    {
+      "name": "bilibili_1",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/bilibili_1.png"
+    },
+    {
+      "name": "bilibili_2",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/bilibili_2_2.png"
+    },
+    {
+      "name": "bilibili_3",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/bilibili_3.png"
+    },
+    {
+      "name": "bilibili_4",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/bilibili_4.png"
+    },
+    {
+      "name": "bodianyinyue",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/bodianyinyue.png"
+    },
+    {
+      "name": "bodianyinyue(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/bodianyinyue%281%29.png"
+    },
+    {
+      "name": "CC直播",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/CCLive.png"
+    },
+    {
+      "name": "damai",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/damai.png"
+    },
+    {
+      "name": "DJmusic",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/DJmusic.png"
+    },
+    {
+      "name": "DJ多多",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/DjDuoDuo.png"
+    },
+    {
+      "name": "dongqiudi",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/dongqiudi.png"
+    },
+    {
+      "name": "douyuzhibo",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/douyuzhibo.png"
+    },
+    {
+      "name": "fanqiexiaoshuo",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/fanqiexiaoshuo.png"
+    },
+    {
+      "name": "fengxingshipin",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/fengxingshipin.png"
+    },
+    {
+      "name": "fileball",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/fileball.png"
+    },
+    {
+      "name": "filmix",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/filmix.png"
+    },
+    {
+      "name": "forward",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/forward.png"
+    },
+    {
+      "name": "forward(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/forward%281%29.png"
+    },
+    {
+      "name": "hamhub",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/hamhub.png"
+    },
+    {
+      "name": "hanxiaoquan",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/hanxiaoquan.png"
+    },
+    {
+      "name": "hongguoduanju",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/hongguoduanju.png"
+    },
+    {
+      "name": "huyazhibo",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/huyazhibo.png"
+    },
+    {
+      "name": "iQIYI",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/iQIYI.png"
+    },
+    {
+      "name": "iQIYI&bilibili",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/iQIYI%26bilibili.png"
+    },
+    {
+      "name": "iQIYI_1",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/iQIYI_1.png"
+    },
+    {
+      "name": "jinritoutiao",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/jinritoutiao.png"
+    },
+    {
+      "name": "kuaishou",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/kuaishou.png"
+    },
+    {
+      "name": "kugou",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/kugou.png"
+    },
+    {
+      "name": "kugou(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/kugou%281%29.png"
+    },
+    {
+      "name": "kuwomusic",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/kuwomusic.png"
+    },
+    {
+      "name": "lanrentingshu",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/lanrentingshu.png"
+    },
+    {
+      "name": "leshishipin",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/leshishipin.png"
+    },
+    {
+      "name": "mangguotv",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/mangguotv.png"
+    },
+    {
+      "name": "mangguotv(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/mangguotv%281%29.png"
+    },
+    {
+      "name": "manxiaosihanman",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/manxiaosihanman.png"
+    },
+    {
+      "name": "maoyan",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/maoyan.png"
+    },
+    {
+      "name": "migushipin",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/migushipin.png"
+    },
+    {
+      "name": "migushipin(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/migushipin%281%29.png"
+    },
+    {
+      "name": "MiniBili",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/MiniBili.png"
+    },
+    {
+      "name": "nanguadianying",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/nanguadianying.png"
+    },
+    {
+      "name": "Netease_Music",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/Netease_Music.png"
+    },
+    {
+      "name": "Netease_Music_Unlock",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/Netease_Music_Unlock.png"
+    },
+    {
+      "name": "omofun",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/omofun.png"
+    },
+    {
+      "name": "pipixia",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/pipixia.png"
+    },
+    {
+      "name": "pipixia(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/pipixia%281%29.png"
+    },
+    {
+      "name": "qidian",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/qidian.png"
+    },
+    {
+      "name": "qidian(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/qidian%281%29.png"
+    },
+    {
+      "name": "qingtingfm",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/qingtingfm.png"
+    },
+    {
+      "name": "qishuiyinyue",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/qishuiyinyue.png"
+    },
+    {
+      "name": "QQ音乐",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/QQMusic.png"
+    },
+    {
+      "name": "reflix",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/reflix.png"
+    },
+    {
+      "name": "reflix(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/reflix%281%29.png"
+    },
+    {
+      "name": "renrenzhuiju",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/renrenzhuiju.png"
+    },
+    {
+      "name": "REX",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/REX.png"
+    },
+    {
+      "name": "REX(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/REX%281%29.png"
+    },
+    {
+      "name": "senplayer",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/senplayer.png"
+    },
+    {
+      "name": "senplayer(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/senplayer%281%29.png"
+    },
+    {
+      "name": "senplayer(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/senplayer%282%29.png"
+    },
+    {
+      "name": "tangxinvlog",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/tangxinvlog.png"
+    },
+    {
+      "name": "taopiaopiao",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/taopiaopiao.png"
+    },
+    {
+      "name": "tengxunshipin",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/tengxunshipin.png"
+    },
+    {
+      "name": "tengxuntiyu",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/tengxuntiyu.png"
+    },
+    {
+      "name": "vidhub",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/vidhub.png"
+    },
+    {
+      "name": "Vidora",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/Vidora.png"
+    },
+    {
+      "name": "WeTV",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/WeTV.png"
+    },
+    {
+      "name": "WeTV_Letter",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/WeTV_Letter.png"
+    },
+    {
+      "name": "woniu4k",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/woniu4k.png"
+    },
+    {
+      "name": "wyy",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/wyy.png"
+    },
+    {
+      "name": "wyy(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/wyy%281%29.png"
+    },
+    {
+      "name": "xiaohuanRodelPlayer",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/xiaohuanRodelPlayer.png"
+    },
+    {
+      "name": "xiaoyuzhou",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/xiaoyuzhou.png"
+    },
+    {
+      "name": "ximalaya",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/ximalaya.png"
+    },
+    {
+      "name": "youkushipin",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/youkushipin.png"
+    },
+    {
+      "name": "youkushipin(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/youkushipin%281%29.png"
+    },
+    {
+      "name": "YY",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/YY_Voice.png"
+    },
+    {
+      "name": "ZAKER",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/ZAKER.png"
+    },
+    {
+      "name": "zuiyou",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/zuiyou.png"
+    },
+    {
+      "name": "七猫小说",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/SevenCat.png"
+    },
+    {
+      "name": "乐播投屏",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/TV_Assistant.png"
+    },
+    {
+      "name": "书旗小说",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/ShuQiCenterReader.png"
+    },
+    {
+      "name": "人人追剧",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/EveryoneVideo.png"
+    },
+    {
+      "name": "优酷视频",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/YouKu_Video.png"
+    },
+    {
+      "name": "全民K歌",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/QQKSong.png"
+    },
+    {
+      "name": "凤凰新闻",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/ifengNews.png"
+    },
+    {
+      "name": "哔哩哔哩",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/Bilibili_2.png"
+    },
+    {
+      "name": "哔哩哔哩漫画",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/BiliComic.png"
+    },
+    {
+      "name": "唱吧",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/Changba.png"
+    },
+    {
+      "name": "喜马拉雅",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/Himalaya.png"
+    },
+    {
+      "name": "大麦",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/Damai_2.png"
+    },
+    {
+      "name": "央视频",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/YangShiPin.png"
+    },
+    {
+      "name": "小喵看书",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/MiaoRead.png"
+    },
+    {
+      "name": "小宇宙",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/CosmosPodcast.png"
+    },
+    {
+      "name": "帆书",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/KebidaDushu.png"
+    },
+    {
+      "name": "得间小说",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/iReaderDejian.png"
+    },
+    {
+      "name": "快手",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/KuaiShou_2.png"
+    },
+    {
+      "name": "快看漫画",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/KuaiKanComic.png"
+    },
+    {
+      "name": "懒人听书",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/LazyAudio.png"
+    },
+    {
+      "name": "掌阅",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/iReader.png"
+    },
+    {
+      "name": "摩天轮",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/FerrisWheel.png"
+    },
+    {
+      "name": "斗鱼",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/Douyu.png"
+    },
+    {
+      "name": "每日赛车",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/MeiRiSaiChe.png"
+    },
+    {
+      "name": "汽水音乐",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/SodaMusic.png"
+    },
+    {
+      "name": "河马剧场",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/HMJC.png"
+    },
+    {
+      "name": "波点音乐",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/BodianMusic.png"
+    },
+    {
+      "name": "淘票票",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/Taopiaopiao_2.png"
+    },
+    {
+      "name": "漫客栈",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/MKZ.png"
+    },
+    {
+      "name": "爱奇艺",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/iQiYi_Video.png"
+    },
+    {
+      "name": "猫耳FM",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/CatEarFM.png"
+    },
+    {
+      "name": "番茄小说",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/DragonRead.png"
+    },
+    {
+      "name": "番茄畅听",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/NovelFM.png"
+    },
+    {
+      "name": "直播吧",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/Zhibo8.png"
+    },
+    {
+      "name": "磁力宅播放器",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/XFuse.png"
+    },
+    {
+      "name": "红果短剧",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/PhoenixVideo.png"
+    },
+    {
+      "name": "纵横小说",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/ZongHeng.png"
+    },
+    {
+      "name": "纷玩岛",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/LiveLab.png"
+    },
+    {
+      "name": "网易云音乐",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/NeteaseCloudMusic.png"
+    },
+    {
+      "name": "网易新闻",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/NeteaseNews.png"
+    },
+    {
+      "name": "腾讯动漫",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/TencentComic.png"
+    },
+    {
+      "name": "腾讯视频",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/Tencent_Video.png"
+    },
+    {
+      "name": "航旅纵横",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/Umetrip.png"
+    },
+    {
+      "name": "芒果TV",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/Mango_TV.png"
+    },
+    {
+      "name": "萤石云视频",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/VideoGo.png"
+    },
+    {
+      "name": "蜻蜓FM",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/QtingFM.png"
+    },
+    {
+      "name": "视频盒子",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/AnyVideoBox.png"
+    },
+    {
+      "name": "豆瓣阅读",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/DoubanRead.png"
+    },
+    {
+      "name": "起点读书",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/QiDian_2.png"
+    },
+    {
+      "name": "配音秀",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/DubbingShow.png"
+    },
+    {
+      "name": "酷我音乐",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/Kuwo.png"
+    },
+    {
+      "name": "酷狗概念版",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/KuGouYouth.png"
+    },
+    {
+      "name": "酷狗铃声",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/KGRing.png"
+    },
+    {
+      "name": "酷狗音乐",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/KuGou_2.png"
+    },
+    {
+      "name": "阅友",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/Yueyou.png"
+    },
+    {
+      "name": "韩小圈",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/media/HanXiaoQuan_2.png"
+    },
+    {
+      "name": "52pojie",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/social/52pojie.png"
+    },
+    {
+      "name": "baidutieba",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/social/baidutieba.png"
+    },
+    {
+      "name": "baidutieba(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/social/baidutieba%281%29.png"
+    },
+    {
+      "name": "baidutieba(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/social/baidutieba%282%29.png"
+    },
+    {
+      "name": "dingding",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/social/dingding.png"
+    },
+    {
+      "name": "dingding(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/social/dingding%281%29.png"
+    },
+    {
+      "name": "douban",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/social/douban.png"
+    },
+    {
+      "name": "ithome",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/social/ithome.png"
+    },
+    {
+      "name": "IT之家",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/social/IThome_2.png"
+    },
+    {
+      "name": "KOOK",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/social/KOOK.png"
+    },
+    {
+      "name": "kuancoolapk",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/social/kuancoolapk.png"
+    },
+    {
+      "name": "kuancoolapk(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/social/kuancoolapk%281%29.png"
+    },
+    {
+      "name": "linuxdo",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/social/linuxdo.png"
+    },
+    {
+      "name": "NodeLoc",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/social/NodeLoc.png"
+    },
+    {
+      "name": "NodeLoc(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/social/NodeLoc%281%29.png"
+    },
+    {
+      "name": "nodeseek",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/social/nodeseek.png"
+    },
+    {
+      "name": "Oopz",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/social/Oopz.png"
+    },
+    {
+      "name": "qq",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/social/qq.png"
+    },
+    {
+      "name": "qq(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/social/qq%281%29.png"
+    },
+    {
+      "name": "qq(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/social/qq%282%29.png"
+    },
+    {
+      "name": "soul",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/social/soul.png"
+    },
+    {
+      "name": "tt",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/social/tt.png"
+    },
+    {
+      "name": "tt(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/social/tt%281%29.png"
+    },
+    {
+      "name": "Uki",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/social/Uki.png"
+    },
+    {
+      "name": "V2ex",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/social/V2ex.png"
+    },
+    {
+      "name": "VVebo",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/social/VVebo.png"
+    },
+    {
+      "name": "wechat",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/social/wechat.png"
+    },
+    {
+      "name": "wechat(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/social/wechat%281%29.png"
+    },
+    {
+      "name": "weibo",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/social/weibo.png"
+    },
+    {
+      "name": "weibo(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/social/weibo%281%29.png"
+    },
+    {
+      "name": "xiaohongshu",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/social/xiaohongshu.png"
+    },
+    {
+      "name": "xiaohongshu(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/social/xiaohongshu%281%29.png"
+    },
+    {
+      "name": "xiaohongshu(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/social/xiaohongshu%282%29.png"
+    },
+    {
+      "name": "YY语音",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/social/YYVoiceTool.png"
+    },
+    {
+      "name": "zhihu",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/social/zhihu.png"
+    },
+    {
+      "name": "他趣",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/social/Taqu.png"
+    },
+    {
+      "name": "半次元",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/social/Bcy.png"
+    },
+    {
+      "name": "堆糖",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/social/DuiTang.png"
+    },
+    {
+      "name": "威锋",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/social/WPForum.png"
+    },
+    {
+      "name": "小红书",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/social/RedPaper.png"
+    },
+    {
+      "name": "微信",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/social/Weixin.png"
+    },
+    {
+      "name": "微信小程序",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/social/WeixinMiniPrograms.png"
+    },
+    {
+      "name": "微博",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/social/Weibo_2.png"
+    },
+    {
+      "name": "微博轻享版",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/social/Weibo_intl.png"
+    },
+    {
+      "name": "微脉圈",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/social/Weimai.png"
+    },
+    {
+      "name": "最右",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/social/ZuiYou.png"
+    },
+    {
+      "name": "比心",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/social/Bixin.png"
+    },
+    {
+      "name": "皮皮虾",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/social/PiPiXia.png"
+    },
+    {
+      "name": "知乎",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/social/Zhihu_2.png"
+    },
+    {
+      "name": "知识星球",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/social/UnnooQuan.png"
+    },
+    {
+      "name": "脉脉",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/social/MaiMai.png"
+    },
+    {
+      "name": "萌娘百科",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/social/MoeGirlWiki.png"
+    },
+    {
+      "name": "虎扑",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/social/HUPU.png"
+    },
+    {
+      "name": "触站",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/social/Chuzhan.png"
+    },
+    {
+      "name": "豆瓣",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/social/DouBan_2.png"
+    },
+    {
+      "name": "贴吧",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/social/Tieba.png"
+    },
+    {
+      "name": "酷安",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/social/CoolApk.png"
+    },
+    {
+      "name": "陌陌",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/social/MOMO.png"
+    },
+    {
+      "name": "飞客",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/social/FlyerTea.png"
+    },
+    {
+      "name": "5EPlay",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/games/5EPlay.png"
+    },
+    {
+      "name": "TapTap",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/games/TapTap.png"
+    },
+    {
+      "name": "wanmeishijiedianjing",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/games/wanmeishijiedianjing.png"
+    },
+    {
+      "name": "zhangshanglol",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/games/zhangshanglol.png"
+    },
+    {
+      "name": "剑网三无界",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/games/SeasunJX3.png"
+    },
+    {
+      "name": "和平营地",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/games/PUBGMHD_Bible.png"
+    },
+    {
+      "name": "完美世界电竞",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/games/PerfectWorldEsport.png"
+    },
+    {
+      "name": "小黑盒",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/games/XiaoHeiHe.png"
+    },
+    {
+      "name": "库街区",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/games/KuroBBS.png"
+    },
+    {
+      "name": "掌上无畏契约",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/games/ValorantBible.png"
+    },
+    {
+      "name": "掌上穿越火线",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/games/CF_Bible.png"
+    },
+    {
+      "name": "掌上英雄联盟",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/games/LOL_Bible.png"
+    },
+    {
+      "name": "推栏",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/games/Daily.png"
+    },
+    {
+      "name": "王者营地",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/games/HonorOfKingsGameHelper.png"
+    },
+    {
+      "name": "米游社",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/games/miHoYoBBS.png"
+    },
+    {
+      "name": "网易大神",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/games/NetEaseGodlike.png"
+    },
+    {
+      "name": "115",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/dev-cloud/115.png"
+    },
+    {
+      "name": "115(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/dev-cloud/115%281%29.png"
+    },
+    {
+      "name": "123",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/dev-cloud/123.png"
+    },
+    {
+      "name": "123云盘",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/dev-cloud/123NetWorkDisk.png"
+    },
+    {
+      "name": "189",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/dev-cloud/189.png"
+    },
+    {
+      "name": "alicloud",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/dev-cloud/alicloud.png"
+    },
+    {
+      "name": "alidrive",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/dev-cloud/alidrive.png"
+    },
+    {
+      "name": "alist",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/dev-cloud/alist.png"
+    },
+    {
+      "name": "alist(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/dev-cloud/alist%281%29.png"
+    },
+    {
+      "name": "baidunetdisk",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/dev-cloud/baidunetdisk.png"
+    },
+    {
+      "name": "baidunetdisk(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/dev-cloud/baidunetdisk%281%29.png"
+    },
+    {
+      "name": "chinamobilemcloud",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/dev-cloud/chinamobilemcloud.png"
+    },
+    {
+      "name": "chinamobilemcloud(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/dev-cloud/chinamobilemcloud%281%29.png"
+    },
+    {
+      "name": "chinaunicomcloud",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/dev-cloud/chinaunicomcloud.png"
+    },
+    {
+      "name": "chinaunicomcloud(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/dev-cloud/chinaunicomcloud%281%29.png"
+    },
+    {
+      "name": "chinaunicomcloud(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/dev-cloud/chinaunicomcloud%282%29.png"
+    },
+    {
+      "name": "chinaunicomcloud(3)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/dev-cloud/chinaunicomcloud%283%29.png"
+    },
+    {
+      "name": "clouddrive2",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/dev-cloud/clouddrive2.png"
+    },
+    {
+      "name": "feiniufnOS",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/dev-cloud/feiniufnOS.png"
+    },
+    {
+      "name": "feiniufnOS(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/dev-cloud/feiniufnOS%281%29.png"
+    },
+    {
+      "name": "jianguoyun",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/dev-cloud/jianguoyun.png"
+    },
+    {
+      "name": "LCSign",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/dev-cloud/LCSign.png"
+    },
+    {
+      "name": "OpenList",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/dev-cloud/OpenList.png"
+    },
+    {
+      "name": "quark",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/dev-cloud/quark.png"
+    },
+    {
+      "name": "quark(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/dev-cloud/quark%281%29.png"
+    },
+    {
+      "name": "xunlei",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/dev-cloud/xunlei.png"
+    },
+    {
+      "name": "中国移动云盘",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/dev-cloud/mobileClouds.png"
+    },
+    {
+      "name": "向日葵",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/dev-cloud/OraySunlogin.png"
+    },
+    {
+      "name": "夸克",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/dev-cloud/QuarkBrowser.png"
+    },
+    {
+      "name": "比特球云盘",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/dev-cloud/BitqiuPan.png"
+    },
+    {
+      "name": "爱啪思道",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/dev-cloud/Asspp.png"
+    },
+    {
+      "name": "爱思助手",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/dev-cloud/i4Assistant.png"
+    },
+    {
+      "name": "百度网盘",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/dev-cloud/BaiduNetDisk_2.png"
+    },
+    {
+      "name": "迅雷",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/dev-cloud/XunLei_2.png"
+    },
+    {
+      "name": "阿里云盘",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/dev-cloud/AliYunDrive.png"
+    },
+    {
+      "name": "1919",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/1919.png"
+    },
+    {
+      "name": "Alibaba",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/Alibaba.png"
+    },
+    {
+      "name": "alipay",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/alipay.png"
+    },
+    {
+      "name": "caixin",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/caixin.png"
+    },
+    {
+      "name": "dewu",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/dewu.png"
+    },
+    {
+      "name": "dongfangcaifu",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/dongfangcaifu.png"
+    },
+    {
+      "name": "jingcai",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/jingcai.png"
+    },
+    {
+      "name": "jingdong",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/jingdong.png"
+    },
+    {
+      "name": "jingdong(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/jingdong%281%29.png"
+    },
+    {
+      "name": "jingdong(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/jingdong%282%29.png"
+    },
+    {
+      "name": "meituan",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/meituan.png"
+    },
+    {
+      "name": "meituan(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/meituan%281%29.png"
+    },
+    {
+      "name": "pinduoduo",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/pinduoduo.png"
+    },
+    {
+      "name": "pinduoduo(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/pinduoduo%281%29.png"
+    },
+    {
+      "name": "shihuo",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/shihuo.png"
+    },
+    {
+      "name": "taobao",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/taobao.png"
+    },
+    {
+      "name": "taobao(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/taobao%281%29.png"
+    },
+    {
+      "name": "taobaoshangou",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/taobaoshangou.png"
+    },
+    {
+      "name": "Wind金融终端",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/WindInfo.png"
+    },
+    {
+      "name": "xianyu",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/xianyu.png"
+    },
+    {
+      "name": "xueqiu",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/xueqiu.png"
+    },
+    {
+      "name": "yunshanfu",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/yunshanfu.png"
+    },
+    {
+      "name": "zhangshangshenghuo",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/zhangshangshenghuo.png"
+    },
+    {
+      "name": "zhangshangshenghuo(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/zhangshangshenghuo%281%29.png"
+    },
+    {
+      "name": "zhaoshangyinhang",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/zhaoshangyinhang.png"
+    },
+    {
+      "name": "zhongguoticai",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/zhongguoticai.png"
+    },
+    {
+      "name": "中国人保",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/PICC_Insurance.png"
+    },
+    {
+      "name": "云闪付",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/UnionPay.png"
+    },
+    {
+      "name": "京东",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/JD.png"
+    },
+    {
+      "name": "京东外卖",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/JDWaimai.png"
+    },
+    {
+      "name": "京东金融",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/JDJinRong.png"
+    },
+    {
+      "name": "什么值得买",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/smzdm.png"
+    },
+    {
+      "name": "华尔街见闻",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/FinanceNews.png"
+    },
+    {
+      "name": "叮咚买菜",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/DingdongMaicai.png"
+    },
+    {
+      "name": "启信宝",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/QiXinBao.png"
+    },
+    {
+      "name": "天猫校园",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/TmallCampus.png"
+    },
+    {
+      "name": "小店掌柜",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/ShopKeeperAdmin.png"
+    },
+    {
+      "name": "小蚕霸王餐",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/XiaoCan.png"
+    },
+    {
+      "name": "小象买菜",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/iMaiCai.png"
+    },
+    {
+      "name": "得物",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/Dewu_2.png"
+    },
+    {
+      "name": "微店",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/Weidian.png"
+    },
+    {
+      "name": "拼多多",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/PinDuoDuo_2.png"
+    },
+    {
+      "name": "挖财记账",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/WaCaiJiZhang.png"
+    },
+    {
+      "name": "支付宝",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/AliPay_2.png"
+    },
+    {
+      "name": "收银通商户端",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/ShouYinTongMerchant.png"
+    },
+    {
+      "name": "新浪财经",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/SinaStock.png"
+    },
+    {
+      "name": "朴朴超市",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/PuPuMall.png"
+    },
+    {
+      "name": "沃尔玛",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/Walmart.png"
+    },
+    {
+      "name": "淘宝",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/Taobao_2.png"
+    },
+    {
+      "name": "爱企查",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/Aiinquiry.png"
+    },
+    {
+      "name": "瑞幸咖啡",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/LuckinCoffee.png"
+    },
+    {
+      "name": "盒马",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/MrHema.png"
+    },
+    {
+      "name": "省钱快报",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/YueDanBa.png"
+    },
+    {
+      "name": "粉象生活",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/FenxiangLife.png"
+    },
+    {
+      "name": "美团外卖",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/MeiTuanItakeaway.png"
+    },
+    {
+      "name": "财新",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/CaixinMedia.png"
+    },
+    {
+      "name": "财联社",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/CaiLianShe.png"
+    },
+    {
+      "name": "转转",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/ZhuanZhuan.png"
+    },
+    {
+      "name": "金十数据",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/Jin10Data.png"
+    },
+    {
+      "name": "闲鱼",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/FleaMarket.png"
+    },
+    {
+      "name": "随手记",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/KingdeeMyMoney.png"
+    },
+    {
+      "name": "雪球",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/Snowball.png"
+    },
+    {
+      "name": "风鸟",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/RiskBird.png"
+    },
+    {
+      "name": "饿了么",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/finance-shop/eleme.png"
+    },
+    {
+      "name": "12123",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/12123.png"
+    },
+    {
+      "name": "12306",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/12306.png"
+    },
+    {
+      "name": "12306(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/12306%281%29.png"
+    },
+    {
+      "name": "12306(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/12306%282%29.png"
+    },
+    {
+      "name": "360摄像机",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/360SmartCamera.png"
+    },
+    {
+      "name": "360智慧生活",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/SafetyHome.png"
+    },
+    {
+      "name": "36氪",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/36Kr.png"
+    },
+    {
+      "name": "58tongcheng",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/58tongcheng.png"
+    },
+    {
+      "name": "anxinjijiaban",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/anxinjijiaban.png"
+    },
+    {
+      "name": "B612咔叽",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/SnowCamera.png"
+    },
+    {
+      "name": "buschelaile",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/buschelaile.png"
+    },
+    {
+      "name": "cainiaoguoguo",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/cainiaoguoguo.png"
+    },
+    {
+      "name": "caiyuntianqi",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/caiyuntianqi.png"
+    },
+    {
+      "name": "ChinaBroadcastNetwork",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/ChinaBroadcastNetwork.png"
+    },
+    {
+      "name": "CSsaomiaoquannengwang",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/CSsaomiaoquannengwang.png"
+    },
+    {
+      "name": "Cubox",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/Cubox.png"
+    },
+    {
+      "name": "dianxin",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/dianxin.png"
+    },
+    {
+      "name": "dianxin(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/dianxin%281%29.png"
+    },
+    {
+      "name": "DigitalHeartbeat",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/DigitalHeartbeat.png"
+    },
+    {
+      "name": "Dlabel云标签",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/Dlabel.png"
+    },
+    {
+      "name": "DREAME",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/DREAME.png"
+    },
+    {
+      "name": "ECOVACS HOME",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/EcovacsHome.png"
+    },
+    {
+      "name": "e充电",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/EasyCharge.png"
+    },
+    {
+      "name": "FollowRSS",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/FollowRSS.png"
+    },
+    {
+      "name": "Foodie",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/Foodie.png"
+    },
+    {
+      "name": "guojiayibao",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/guojiayibao.png"
+    },
+    {
+      "name": "hanglvzonghengumetrip",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/hanglvzonghengumetrip.png"
+    },
+    {
+      "name": "hanglvzonghengumetrip(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/hanglvzonghengumetrip%281%29.png"
+    },
+    {
+      "name": "iqoo",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/iqoo.png"
+    },
+    {
+      "name": "jianying",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/jianying.png"
+    },
+    {
+      "name": "Jinrishuiyinxiangji",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/Jinrishuiyinxiangji.png"
+    },
+    {
+      "name": "jiuhaochuxing",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/jiuhaochuxing.png"
+    },
+    {
+      "name": "kaogongleida",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/kaogongleida.png"
+    },
+    {
+      "name": "keep",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/keep.png"
+    },
+    {
+      "name": "keep(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/keep%281%29.png"
+    },
+    {
+      "name": "liantong",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/liantong.png"
+    },
+    {
+      "name": "liantong(0)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/liantong%280%29.png"
+    },
+    {
+      "name": "meituxiuxiu",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/meituxiuxiu.png"
+    },
+    {
+      "name": "meituxiuxiu(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/meituxiuxiu%281%29.png"
+    },
+    {
+      "name": "OKOK",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/OKOK.png"
+    },
+    {
+      "name": "oneplus1+",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/oneplus1%2B.png"
+    },
+    {
+      "name": "PICOOC",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/PICOOC.png"
+    },
+    {
+      "name": "pinganhaochezhu",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/pinganhaochezhu.png"
+    },
+    {
+      "name": "Roborock",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/Roborock.png"
+    },
+    {
+      "name": "RQrun",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/RQrun.png"
+    },
+    {
+      "name": "shunfeng",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/shunfeng.png"
+    },
+    {
+      "name": "Stay",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/Stay.png"
+    },
+    {
+      "name": "Tencent",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/Tencent.png"
+    },
+    {
+      "name": "tengxunditu",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/tengxunditu.png"
+    },
+    {
+      "name": "tengxunshoujiguanjia",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/tengxunshoujiguanjia.png"
+    },
+    {
+      "name": "topwidge",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/topwidge.png"
+    },
+    {
+      "name": "UC",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/UC.png"
+    },
+    {
+      "name": "UC(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/UC%281%29.png"
+    },
+    {
+      "name": "WakeUp课程表",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/WakeupSchedule.png"
+    },
+    {
+      "name": "wangshangguowang",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/wangshangguowang.png"
+    },
+    {
+      "name": "wifiwannengyaoshi",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/wifiwannengyaoshi.png"
+    },
+    {
+      "name": "wps",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/wps.png"
+    },
+    {
+      "name": "wps(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/wps%281%29.png"
+    },
+    {
+      "name": "WPS文档",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/WPS_Documents.png"
+    },
+    {
+      "name": "wuyouxing",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/wuyouxing.png"
+    },
+    {
+      "name": "Xiaomi",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/Xiaomi.png"
+    },
+    {
+      "name": "xiaomingjisuanqi",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/xiaomingjisuanqi.png"
+    },
+    {
+      "name": "xiaoniudiandongche",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/xiaoniudiandongche.png"
+    },
+    {
+      "name": "xiechenglvxing",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/xiechenglvxing.png"
+    },
+    {
+      "name": "xiechenglvxing(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/xiechenglvxing%281%29.png"
+    },
+    {
+      "name": "xitongdianchifenxi",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/xitongdianchifenxi.png"
+    },
+    {
+      "name": "Xmind",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/Xmind.png"
+    },
+    {
+      "name": "xuexitong",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/xuexitong.png"
+    },
+    {
+      "name": "yidong",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/yidong.png"
+    },
+    {
+      "name": "yidong(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/yidong%281%29.png"
+    },
+    {
+      "name": "yiqidazhong",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/yiqidazhong.png"
+    },
+    {
+      "name": "zuimeibizhi",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/zuimeibizhi.png"
+    },
+    {
+      "name": "一刻相册",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/BaiduPhoto.png"
+    },
+    {
+      "name": "一甜相机",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/Yitian.png"
+    },
+    {
+      "name": "一键抠图",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/OneClickCutout.png"
+    },
+    {
+      "name": "万年历",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/iReaderCityZHWNL.png"
+    },
+    {
+      "name": "下厨房",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/XiaChuFang.png"
+    },
+    {
+      "name": "两步路户外助手",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/2bulu.png"
+    },
+    {
+      "name": "中华万年历",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/EtouchEcalendar.png"
+    },
+    {
+      "name": "中国天气",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/WeatherChina.png"
+    },
+    {
+      "name": "中国电信",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/ChinaTetlcom.png"
+    },
+    {
+      "name": "中国移动",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/ChinaMobile.png"
+    },
+    {
+      "name": "中国联通",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/ChinaUnicom.png"
+    },
+    {
+      "name": "丰巢",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/FC_Box.png"
+    },
+    {
+      "name": "云鲸智能",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/NarwelRobots.png"
+    },
+    {
+      "name": "亲宝宝",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/Qbb.png"
+    },
+    {
+      "name": "健康160",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/91160.png"
+    },
+    {
+      "name": "催眠大师",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/Hypnotist.png"
+    },
+    {
+      "name": "创维智慧云",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/SkyworthDigitalPicamera.png"
+    },
+    {
+      "name": "前程无忧",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/51Job.png"
+    },
+    {
+      "name": "医考帮",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/YiKaoBang.png"
+    },
+    {
+      "name": "华住会",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/HantingHotels.png"
+    },
+    {
+      "name": "南网在线",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/CSG.png"
+    },
+    {
+      "name": "口袋壁纸",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/ShoujiDesk.png"
+    },
+    {
+      "name": "图怪兽",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/TuGuaiShou.png"
+    },
+    {
+      "name": "墨迹天气",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/MojiWeather.png"
+    },
+    {
+      "name": "多屏互动",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/TCLnScreen.png"
+    },
+    {
+      "name": "大姨妈月经期助手",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/Dayima.png"
+    },
+    {
+      "name": "天天跳绳",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/CrazyRope.png"
+    },
+    {
+      "name": "天气",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/AppleWeather.png"
+    },
+    {
+      "name": "天气通",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/TianQiTong.png"
+    },
+    {
+      "name": "天气预报",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/iReaderCityWeather.png"
+    },
+    {
+      "name": "夸克扫描王",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/QuarkScanking.png"
+    },
+    {
+      "name": "好轻",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/YunmaiScale.png"
+    },
+    {
+      "name": "学习通",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/ChaoXingStudy.png"
+    },
+    {
+      "name": "宝宝树孕育",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/BabyTree.png"
+    },
+    {
+      "name": "小桔充电",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/XiaojukejiCharge.png"
+    },
+    {
+      "name": "小白智慧打印",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/XiaobaiPrint.png"
+    },
+    {
+      "name": "小睡眠",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/HeartideBrainWave.png"
+    },
+    {
+      "name": "小米音箱",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/XiaomiSpeaker.png"
+    },
+    {
+      "name": "彩云天气",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/ColorfulClouds.png"
+    },
+    {
+      "name": "彩云天气Pro",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/ColorfulCloudsPro.png"
+    },
+    {
+      "name": "快对",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/KuaiDuiZuoYe.png"
+    },
+    {
+      "name": "快影",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/KwaiVideoeditor.png"
+    },
+    {
+      "name": "快递100",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/KuaiDi100.png"
+    },
+    {
+      "name": "悟空浏览器",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/WukongBrowser.png"
+    },
+    {
+      "name": "慧生活798",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/SmartLife.png"
+    },
+    {
+      "name": "成分喵",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/ChengFenMiao.png"
+    },
+    {
+      "name": "掌上公交",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/SouguMyBus.png"
+    },
+    {
+      "name": "排班日历",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/AxWorkSchedule.png"
+    },
+    {
+      "name": "搜图神器",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/SearchPicture.png"
+    },
+    {
+      "name": "携程旅行",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/Ctrip.png"
+    },
+    {
+      "name": "摩托范",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/MotorFans.png"
+    },
+    {
+      "name": "无他相机",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/WutaCamera.png"
+    },
+    {
+      "name": "易校园",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/YiSchool.png"
+    },
+    {
+      "name": "智慧苏州",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/SuZhouCitizenCard.png"
+    },
+    {
+      "name": "智联招聘",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/ZhiLianZhaoPin.png"
+    },
+    {
+      "name": "智行火车票",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/ZhixingHC.png"
+    },
+    {
+      "name": "最美壁纸",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/BestWall.png"
+    },
+    {
+      "name": "有道云笔记",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/YoudaoNote.png"
+    },
+    {
+      "name": "有道翻译官",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/YoudaoTrans.png"
+    },
+    {
+      "name": "汽车之家",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/AutoHome.png"
+    },
+    {
+      "name": "测测",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/Cece.png"
+    },
+    {
+      "name": "海雀",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/AlcidaeVideo.png"
+    },
+    {
+      "name": "深圳地铁",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/SZMetro.png"
+    },
+    {
+      "name": "滴滴出行",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/DiDi.png"
+    },
+    {
+      "name": "滴答出行",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/DidaPincheTaxi.png"
+    },
+    {
+      "name": "特来电",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/GotoCharge.png"
+    },
+    {
+      "name": "百度",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/Baidu.png"
+    },
+    {
+      "name": "百度地图",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/BaiduMap.png"
+    },
+    {
+      "name": "百度文库",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/BaiduWenku.png"
+    },
+    {
+      "name": "百度翻译",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/BaiduTranslate.png"
+    },
+    {
+      "name": "百度输入法",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/Baidu_input_method.png"
+    },
+    {
+      "name": "百词斩",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/BaiCiZhan.png"
+    },
+    {
+      "name": "盖得排行",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/GuideRank.png"
+    },
+    {
+      "name": "看天",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/Kantian.png"
+    },
+    {
+      "name": "看家王",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/ChatCam.png"
+    },
+    {
+      "name": "稿定设计",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/GaoDing.png"
+    },
+    {
+      "name": "米家",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/MiHome.png"
+    },
+    {
+      "name": "粉笔",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/FenBi.png"
+    },
+    {
+      "name": "网易有道词典",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/YoudaoDict.png"
+    },
+    {
+      "name": "网易邮箱大师",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/MailMaster.png"
+    },
+    {
+      "name": "美丽修行",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/Meizhixiuxing.png"
+    },
+    {
+      "name": "美图秀秀",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/MeiTu.png"
+    },
+    {
+      "name": "美柚",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/MeetYou.png"
+    },
+    {
+      "name": "美颜相机",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/MeituMYXJ.png"
+    },
+    {
+      "name": "美食杰",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/MeiShiJie.png"
+    },
+    {
+      "name": "联掌门户",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/LZMH.png"
+    },
+    {
+      "name": "胖乖生活",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/PangguaiLife.png"
+    },
+    {
+      "name": "腾讯文档",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/TXDocs.png"
+    },
+    {
+      "name": "菜鸟",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/Cainiao.png"
+    },
+    {
+      "name": "萝卜快跑",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/RoboTaxi.png"
+    },
+    {
+      "name": "薄荷健康",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/BooHee.png"
+    },
+    {
+      "name": "虎嗅",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/Huxiu.png"
+    },
+    {
+      "name": "蜗牛睡眠",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/SnailSleep.png"
+    },
+    {
+      "name": "行者户外",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/OnTheWay.png"
+    },
+    {
+      "name": "贝壳找房",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/Beike.png"
+    },
+    {
+      "name": "超级课程表",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/MyFriday.png"
+    },
+    {
+      "name": "车来了",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/Chelaile.png"
+    },
+    {
+      "name": "闪动校园",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/ShandongSchool.png"
+    },
+    {
+      "name": "顺丰速运",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/SF-Express.png"
+    },
+    {
+      "name": "飞常准",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/FeeyoVeryZhunLITE.png"
+    },
+    {
+      "name": "飞猪旅行",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/TaobaoTravel.png"
+    },
+    {
+      "name": "马克水印相机",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/marki.png"
+    },
+    {
+      "name": "马蜂窝",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/MaFengWo.png"
+    },
+    {
+      "name": "驾校一点通",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/JiaXiaoDrive.png"
+    },
+    {
+      "name": "驾考宝典",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/JiaKaoBaoDian.png"
+    },
+    {
+      "name": "高德地图",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/cn-apps/tools/Amap.png"
+    }
+  ]
+}
