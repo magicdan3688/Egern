@@ -597,6 +597,7 @@ def generate_readme(
         f"| KeLee（可莉 / luestr） | https://github.com/luestr/IconResource | {source_counts['kelee']} |",
         f"| Qure（Koolson） | https://github.com/Koolson/Qure | {source_counts['qure']} |",
         f"| lodepuly（彩色静态旗帜） | https://gitlab.com/lodepuly/iconlibrary | {source_counts['lodepuly']} |",
+        f"| 自定义补充 (`icons/custom/`) | 本仓库自维护 | {source_counts['custom']} |",
         "",
         "## 自动同步",
         "",
@@ -637,9 +638,9 @@ def main() -> None:
         ensure_upstream_repos(upstream_dir)
 
     try:
-        # Clean all existing category folders & JSONs
+        # Clean all existing category folders & JSONs (preserve scripts/ and custom/)
         for child in icons_dir.iterdir():
-            if child.is_dir() and child.name != "scripts":
+            if child.is_dir() and child.name not in ("scripts", "custom"):
                 shutil.rmtree(child)
         for old_json in icons_dir.glob("icons-*.json"):
             old_json.unlink()
@@ -662,6 +663,45 @@ def main() -> None:
         converted_files: list[str] = []
         missing_files: list[str] = []
         dup_stats: Counter = Counter()
+
+        # 0. Ingest custom icons first (highest priority, preserved across syncs)
+        custom_dir = icons_dir / "custom"
+        if custom_dir.exists():
+            valid_cats = {cid for cid, _, _, _ in CATEGORIES}
+            for src_file in sorted(custom_dir.rglob("*.png")):
+                rel_parts = src_file.relative_to(custom_dir).parts
+                if len(rel_parts) == 2 and rel_parts[0] in valid_cats:
+                    cat_id, sub_id = rel_parts[0], ""
+                elif len(rel_parts) == 3 and rel_parts[0] in valid_cats:
+                    cat_id, sub_id = rel_parts[0], rel_parts[1]
+                else:
+                    print(f"[WARN] Skip custom icon with unexpected path: {src_file}")
+                    continue
+
+                clean_name = src_file.stem
+                out_filename = src_file.name
+                dst_dir = icons_dir / cat_id / sub_id if sub_id else icons_dir / cat_id
+                dst_file = dst_dir / out_filename
+                was_converted, sha256 = copy_as_valid_png(src_file, dst_file)
+                if was_converted:
+                    rel_converted = f"{cat_id}/{sub_id}/{out_filename}" if sub_id else f"{cat_id}/{out_filename}"
+                    converted_files.append(rel_converted)
+
+                seen_names.add(clean_name.lower())
+                seen_shas.add(sha256)
+                seen_dir_filenames.add((cat_id, sub_id, out_filename.lower()))
+
+                entry = {
+                    "name": clean_name,
+                    "url": build_raw_url(cat_id, sub_id, out_filename),
+                    "category": cat_id,
+                    "sub": sub_id,
+                    "source": "custom",
+                }
+                kept_entries.append(entry)
+                by_cat[cat_id].append(entry)
+                sub_counts[(cat_id, sub_id)] += 1
+                source_counts["custom"] += 1
 
         for source, json_path in manifest_sources:
             data = json.loads(json_path.read_text(encoding="utf-8"))
