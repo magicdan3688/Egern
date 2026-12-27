@@ -224,6 +224,8 @@ DOMAIN-SUFFIX,emby.yusen.us.ci
 DOMAIN-SUFFIX,embya.yusen.cyou
 DOMAIN-SUFFIX,emby.yusen.cc.cd
 DOMAIN-SUFFIX,yuchu.tv
+DOMAIN-SUFFIX,emby.aurx.top
+DOMAIN-SUFFIX,cdn.aurx.top
 IP-CIDR,152.53.67.239/32,no-resolve
 IP-CIDR,168.119.137.205/32,no-resolve
 IP-CIDR,188.172.228.49/32,no-resolve
