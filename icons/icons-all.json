@@ -207,6 +207,14 @@
       "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Canada.png"
     },
     {
+      "name": "Canada(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Canada%281%29.png"
+    },
+    {
+      "name": "Canada(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Canada%282%29.png"
+    },
+    {
       "name": "CAS",
       "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/CAS.png"
     },
@@ -977,6 +985,18 @@
     {
       "name": "PA",
       "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/PA.png"
+    },
+    {
+      "name": "Pakistan",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Pakistan.png"
+    },
+    {
+      "name": "Pakistan(1)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Pakistan%281%29.png"
+    },
+    {
+      "name": "Pakistan(2)",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/flags/Pakistan%282%29.png"
     },
     {
       "name": "PE",
@@ -2615,6 +2635,14 @@
       "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/dev-cloud/github%281%29.png"
     },
     {
+      "name": "GitHub_1",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/dev-cloud/GitHub_1.png"
+    },
+    {
+      "name": "GitHub_2",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/dev-cloud/GitHub_2.png"
+    },
+    {
       "name": "GitHub_Letter",
       "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/dev-cloud/GitHub_Letter.png"
     },
@@ -2907,6 +2935,10 @@
       "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/Apple_Fitness%2B_Letter.png"
     },
     {
+      "name": "Apple_Intelligence",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/Apple_Intelligence.png"
+    },
+    {
       "name": "Apple_Update",
       "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/Apple_Update.png"
     },
@@ -2953,6 +2985,10 @@
     {
       "name": "chrom(1)",
       "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/chrom%281%29.png"
+    },
+    {
+      "name": "Codex",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/Codex.png"
     },
     {
       "name": "Darkroom",
@@ -3019,12 +3055,20 @@
       "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/google%282%29.png"
     },
     {
+      "name": "Google_Antigravity",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/Google_Antigravity.png"
+    },
+    {
       "name": "Google_Opinion_Rewards",
       "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/Google_Opinion_Rewards.png"
     },
     {
       "name": "Google_Search",
       "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/Google_Search.png"
+    },
+    {
+      "name": "Google_Voice",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/Google_Voice.png"
     },
     {
       "name": "GoogleEarth",
@@ -3161,6 +3205,10 @@
     {
       "name": "siri(1)",
       "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/siri%281%29.png"
+    },
+    {
+      "name": "Siri_AI",
+      "url": "https://raw.githubusercontent.com/magicdan3688/Egern/main/icons/foreign-apps/tools/Siri_AI.png"
     },
     {
       "name": "Spark",
