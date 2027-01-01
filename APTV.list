@@ -1,8 +1,8 @@
 # APTV Merged Rule Set
 # Source (Gary): https://raw.githubusercontent.com/marcuccilli/gary/main/iptv_surge.list
 # Source (Gooodies): scripts/aptv-gooodies.txt
-# Count: 618 total (Gary: 569, Gooodies added: 49)
-# Updated: 2026-12-31 (UTC)
+# Count: 620 total (Gary: 571, Gooodies added: 49)
+# Updated: 2027-01-01 (UTC)
 
 DOMAIN-SUFFIX,0b73ace69ebb45eaa249bb87837cb958.mediatailor.us-west-2.amazonaws.com
 DOMAIN-SUFFIX,168.sryze.cc
@@ -183,6 +183,7 @@ DOMAIN-SUFFIX,cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv
 DOMAIN-SUFFIX,chunk.tvnow247.today
 DOMAIN-SUFFIX,citynewsregional.akamaized.net
 DOMAIN-SUFFIX,commonsensemedi-sensical2up-xumo.amagi.tv
+DOMAIN-SUFFIX,d114tb6faql2t2.cloudfront.net
 DOMAIN-SUFFIX,d11r33s5i066xh.cloudfront.net
 DOMAIN-SUFFIX,d12d7l9tv5dqq8.cloudfront.net
 DOMAIN-SUFFIX,d15aro46bnpfm8.cloudfront.net
@@ -242,6 +243,7 @@ DOMAIN-SUFFIX,d3a758x015e11m.cloudfront.net
 DOMAIN-SUFFIX,d3b3ldcvgsu291.cloudfront.net
 DOMAIN-SUFFIX,d3b6q2ou5kp8ke.cloudfront.net
 DOMAIN-SUFFIX,d3bsgqzbpkrvbb.cloudfront.net
+DOMAIN-SUFFIX,d3c1c24fc3a94bc18b8fb1751c89199c.mediatailor.us-west-2.amazonaws.com
 DOMAIN-SUFFIX,d3ca4qxsdzlrju.cloudfront.net
 DOMAIN-SUFFIX,d3dem8ae9kaqav.cloudfront.net
 DOMAIN-SUFFIX,d3ejxpiq19cu3i.cloudfront.net
